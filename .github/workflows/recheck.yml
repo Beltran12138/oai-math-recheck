@@ -54,7 +54,8 @@ jobs:
           UPSTREAM_SHA_IN: ${{ github.event.inputs.upstream_sha }}
         run: |
           if [ -n "$UPSTREAM_SHA_IN" ]; then export UPSTREAM_SHA="$UPSTREAM_SHA_IN"; fi
-          chmod +x recheck.sh audit.sh
+          # No chmod here on purpose: the scripts must be executable straight
+          # from a clone, exactly as the README tells readers to run them.
           ./recheck.sh "$FAMILY"
 
       # The 42 "Built …" lines are the primary evidence for gate A, so put them
