@@ -1,0 +1,60 @@
+== 2026-11-29T10:17:41Z start; harness HEAD 8b46153
+
+==> fetching OAI/LinearAlgebra/SpectralBooks from openai/math @ 3344da59991e
+    840 files, 84747 lines
+
+==> checking the family imports nothing beyond Mathlib
+    needs imports this harness does not provide:
+      OAI.Analysis.AffineBernstein.SphereIsometry
+      OAI.Computability.BorderVNP.CrossingNormalization
+      OAI.Computability.BorderVNP.DiagonalPaidColumns
+      OAI.Computability.BorderVNP.ModelGateExtension
+      OAI.Computability.BorderVNP.ModelGroundImage
+      OAI.Computability.BorderVNP.TransferInteger
+      OAI.Computability.QuantumFactoring.ArithmeticPredicates
+      OAI.Computability.QuantumFactoring.BooleanAlgebra
+      OAI.Computability.QuantumFactoring.BooleanFold
+      OAI.Computability.QuantumFactoring.BooleanNetwork
+      OAI.Computability.QuantumFactoring.BooleanNetworkFurther
+      OAI.Computability.QuantumFactoring.BooleanVector
+      OAI.Computability.QuantumFactoring.ModularMultiply
+      OAI.Computability.VPVNP.PolynomialBounds
+      OAI.Geometry.HyperbolicGroups.Basic
+      OAI.Geometry.HyperbolicGroups.BoundaryEnumeration
+      OAI.Geometry.HyperbolicGroups.BoundaryList
+      OAI.Geometry.HyperbolicGroups.BoundaryRotation
+      OAI.Geometry.HyperbolicGroups.CATZero
+      OAI.Geometry.HyperbolicGroups.ConeData
+      OAI.Geometry.HyperbolicGroups.CycleCount
+      OAI.Geometry.HyperbolicGroups.IndexedFace
+      OAI.Geometry.HyperbolicGroups.IndexedFillingValue
+      OAI.Geometry.HyperbolicGroups.MetricProduct
+      OAI.Geometry.HyperbolicGroups.PairingForest
+      OAI.Geometry.HyperbolicGroups.PermEuler
+      OAI.Geometry.HyperbolicGroups.PictureEuler
+      OAI.Geometry.HyperbolicGroups.PictureFullSeparator
+      OAI.Geometry.HyperbolicGroups.PictureLeaf
+      OAI.Geometry.HyperbolicGroups.PictureUnderlyingGraph
+      OAI.Geometry.HyperbolicGroups.TangentCone
+      OAI.Geometry.HyperbolicGroups.WordPictureBase
+      OAI.Geometry.IntegralFillings.Geometry.Comparison
+      OAI.Hierarchy.PrimeFlats
+      OAI.LinearAlgebra.MatrixExponent.FieldExtension
+      OAI.LinearAlgebra.MatrixExponent.Integral.Model
+      OAI.LinearAlgebra.MatrixExponent.Integral.RingFormula
+      OAI.LinearAlgebra.MatrixMultiplication.Arithmetic.NaiveAlgorithm
+      OAI.LinearAlgebra.MatrixMultiplication.Arithmetic.Padding
+      OAI.LinearAlgebra.MatrixMultiplication.Arithmetic.ProgramComposition
+      OAI.LinearAlgebra.MatrixMultiplication.Arithmetic.RecursiveBlockPrograms
+      OAI.LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Spectrum.MultiplicativeStates
+      OAI.LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Spectrum.StateObstruction
+      OAI.LinearAlgebra.MatrixMultiplication.Main
+      OAI.LinearAlgebra.MatrixMultiplication.Rectangular.Growth
+      OAI.LinearAlgebra.MatrixMultiplication.Tensor.ComplexMatrixTensor
+      OAI.LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensor
+      OAI.LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensorBatching
+      OAI.LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensorFlattening
+      OAI.Probability.Perceptron.Sphere.GaussianPolar
+      OAI.Probability.SpanningForest.CauchyBinet
+    That is itself a finding -- report it, do not work around it.
+== 2026-11-29T10:18:10Z RECHECK_EXIT=0

@@ -78,6 +78,16 @@ NF=$(find "$SRC/$FAMILY_DIR" -name '*.lean' | wc -l | tr -d ' ')
 NL=$(find "$SRC/$FAMILY_DIR" -name '*.lean' -exec cat {} + | wc -l | tr -d ' ')
 echo "    $NF files, $NL lines"
 
+# CLOSURE_ROOTS: build only the transitive import closure of these modules.
+# For a directory shared by many results (SpectralBooks holds 840 files), the
+# rest of the directory imports developments this family never uses.  Widens
+# the sparse checkout until every OAI import resolves; fails if one does not.
+if [ -n "${CLOSURE_ROOTS:-}" ]; then
+  say "import closure of: $CLOSURE_ROOTS"
+  python3 -I "$REPO_ROOT/tools/closure.py" "$UP" $CLOSURE_ROOTS | sed 's/^/    /'
+  [ "${PIPESTATUS[0]}" = "0" ] || { echo "closure incomplete" >&2; exit 2; }
+fi
+
 # --------------------------------------------- 2. dependency admissibility
 say "checking the family imports nothing beyond Mathlib"
 # EXTRA_DIRS: other proof directories this family imports.  Their own imports
@@ -96,7 +106,12 @@ for d in ${EXTRA_DIRS:-}; do
   SELF_PREFIXES="$SELF_PREFIXES ${d//\//.}"
   DIRS="$DIRS $SRC/$d"
 done
-BAD=$(find $DIRS -name '*.lean' -exec grep -h '^import ' {} + \
+if [ -n "${CLOSURE_ROOTS:-}" ]; then
+  SCAN() { sed 's|\.|/|g; s|^|'"$SRC"'/|; s|$|.lean|' "$UP/closure.txt" | xargs grep -h '^import '; }
+else
+  SCAN() { find $DIRS -name '*.lean' -exec grep -h '^import ' {} +; }
+fi
+BAD=$(SCAN \
       | awk '{print $2}' | sort -u \
       | grep -vE '^(Init|Lean|Std|Mathlib|Batteries|Aesop|Qq|Plausible|ImportGraph|LeanSearchClient|ProofWidgets)(\.|$)' \
       | awk -v P="$SELF_PREFIXES" 'BEGIN { n = split(P, p, " ") }
@@ -120,12 +135,27 @@ PROJ="$WORK/proj"
 TOP="${FAMILY_DIR%%/*}"
 rm -rf "$PROJ/$TOP" "$PROJ/ComparatorChallenges"
 mkdir -p "$PROJ/$(dirname "$FAMILY_DIR")"
+if [ -n "${CLOSURE_ROOTS:-}" ]; then
+  for d in $FAMILY_DIR ${EXTRA_DIRS:-}; do
+    [ "${d%%/*}" = "$TOP" ] || { echo "extra dir $d is outside $TOP/" >&2; exit 1; }
+  done
+  grep -v '^ComparatorChallenges\.' "$UP/closure.txt" | while read -r m; do
+    f="${m//.//}.lean"
+    case " $FAMILY_DIR ${EXTRA_DIRS:-} " in
+      *" ${f%/*} "*|*" $(echo "$f" | cut -d/ -f1-3) "*) ;;
+      *) echo "closure module $m is outside FAMILY_DIR/EXTRA_DIRS" >&2; exit 1 ;;
+    esac
+    mkdir -p "$PROJ/$(dirname "$f")"; cp "$SRC/$f" "$PROJ/$f"
+  done || exit 1
+  echo "    copied $(grep -vc '^ComparatorChallenges\.' "$UP/closure.txt") closure modules (not whole directories)"
+else
 cp -R "$SRC/$FAMILY_DIR" "$PROJ/$(dirname "$FAMILY_DIR")/"
 for d in ${EXTRA_DIRS:-}; do
   [ "${d%%/*}" = "$TOP" ] || { echo "extra dir $d is outside $TOP/" >&2; exit 1; }
   mkdir -p "$PROJ/$(dirname "$d")"
   cp -R "$SRC/$d" "$PROJ/$(dirname "$d")/"
 done
+fi
 # COPIED_FROM: a second challenge file whose definitions an audit file copies,
 # e.g. to check that one proof development closes another one's statement.
 for c in ${CHALLENGE:-} ${COPIED_FROM:-}; do

@@ -35,12 +35,13 @@ skip() { printf '    SKIP  %s\n' "$1"; }
 gate A "OpenAI's proof compiles"
 BE=$(grep -o 'BUILD_EXIT=[0-9]*' build.log | tail -1 | cut -d= -f2)
 EL=$(grep -o 'ELAPSED_SECONDS=[0-9]*' build.log | tail -1 | cut -d= -f2)
-NSRC=$(find "$FAMILY_DIR" -name '*.lean' | wc -l | tr -d ' ')
+# Every directory the family is built from (EXTRA_DIRS too), not just the first.
+NSRC=$(for d in $FAMILY_DIR ${EXTRA_DIRS:-}; do find "$d" -name '*.lean'; done | wc -l | tr -d ' ')
 # `lake build` also exits 0 when a lean_lib glob matches nothing, so exit 0 on
 # its own would let this gate pass while measuring nothing.  The number that
 # earns the gate is the count of .olean files actually on disk; the count of
 # modules Lake reports building is informational, and is 0 on a cached re-run.
-NOLEAN=$(find .lake/build -path "*/$FAMILY_DIR/*" -name '*.olean' 2>/dev/null | wc -l | tr -d ' ')
+NOLEAN=$(for d in $FAMILY_DIR ${EXTRA_DIRS:-}; do find .lake/build -path "*/$d/*" -name '*.olean' 2>/dev/null; done | wc -l | tr -d ' ')
 NBUILT=$(grep -cE "Built ${FAMILY_DIR//\//\.}\." build.log)
 if [ "${BE:-1}" != "0" ]; then
   no "build exit $BE"; grep -E '^error' build.log | head -3
