@@ -126,3 +126,22 @@ kept, with that wrong line in it.
   faults of our own.
 - Everything stays local (WSL clone, local commits, no push). Any external report
   is the user's decision.
+
+## Amendment 2026-11-29 b (written after phase 1 result, before any phase 2 run)
+
+Phase 1 result is in `RESULT.md` (commit `c030364`).
+
+For phase 2:
+- **Comparator.** The binary is the YM run's `d03acab`, which is exactly tag
+  v4.34.0. It reads lean4export's text output, not `.olean` files.
+- **lean4export.** It has no v4.34.1 tag. The plan is the official tag v4.34.0
+  (`076e8e5`) with `lean-toolchain` changed to `leanprover/lean4:v4.34.1`, the
+  toolchain openai/math pins, so it can read the project's `.olean` files. No
+  source line changes.
+- **Who builds it.** The auto-mode classifier blocked me from making this change.
+  The user chose to run the build themselves (script `build-lean4export.sh`, which
+  prints the diff).
+- **Sandbox.** Comparator runs on a fresh copy of the project with no
+  `.lake/build`, so the first compilation of OpenAI's files happens inside the
+  sandbox, as in YM. Mathlib packages are hard-linked, not rebuilt.
+- **Gates P1–P3** are unchanged from §3.
