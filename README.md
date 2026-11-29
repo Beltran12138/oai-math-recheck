@@ -142,7 +142,7 @@ what a pass does not show.
     socket guard, and rejects both controls.
   - We found the exact rectangular formula and `α = 1/2` in no manuscript; the
     paper itself states `1/2 ≤ α ≤ 2/3`.
-  - Single architecture, no CI run yet.
+  - Same gate results on a GitHub-hosted x86_64 runner, run [46257533198](https://github.com/Beltran12138/oai-math-recheck/actions/runs/46257533198) (28m59s build).
 
 ## What family 325 actually claims — read this before quoting any of it
 
