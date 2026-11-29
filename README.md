@@ -131,6 +131,18 @@ what a pass does not show.
   Apple M4; gate F's 11 hits were two defects in gate F itself
   (`quotPrecheck` missing from the benign list, a macro pattern that matched
   doc-comment prose), since fixed. Single architecture so far.
+- [**107-exact**](families/107-exact/RESULT.md): the November 24 update. Over every
+  field it proves `ω_F = 9/4` and `α_F = 1/2`, plus an exact rectangular formula, all
+  in a division-free model with formal-polynomial correctness. Checked at upstream
+  `3344da5`.
+  - The solution's directory is shared with unrelated results, so only its import
+    closure is built: 593 modules, Mathlib-only. This is what `CLOSURE_ROOTS` is for.
+  - Gates A, B, C, E and F pass on x86_64 (WSL).
+  - The official Comparator accepts the solution inside landrun plus a systemd
+    socket guard, and rejects both controls.
+  - We found the exact rectangular formula and `α = 1/2` in no manuscript; the
+    paper itself states `1/2 ≤ α ≤ 2/3`.
+  - Single architecture, no CI run yet.
 
 ## What family 325 actually claims — read this before quoting any of it
 

@@ -2,6 +2,21 @@
 
 Pre-registration: `PLAN.md`, committed at `5a945aa` before any build result.
 
+Commit hashes. The work was committed on a local clone, then cherry-picked onto
+`origin/main` for publication. Cherry-picking keeps author dates, so the order
+"pre-registration before result" is unchanged. Local to published:
+
+- `5a945aa` to `2cc9a45` (pre-registration)
+- `c030364` to `630acb5`
+- `1cd5238` to `5ed0db1` (amendment b)
+- `41db156` to `de9141e`
+
+PLAN.md and the text below cite the local hashes.
+
+In phase 2, control P2 backs up the challenge before editing it. That backup,
+`MatrixExponent.lean.orig`, is not published, because this repository keeps no
+copies of upstream files. It is byte-identical to the pinned challenge.
+
 ## Run
 
 | item | value |
