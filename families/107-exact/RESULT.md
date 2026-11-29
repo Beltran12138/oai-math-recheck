@@ -86,3 +86,39 @@ that the literature's ω is at least 9/4 over every field, which refutes ω = 2.
 - It does not include an adversarial Comparator run in a sandbox (phase 2, pending).
 - It does not use a second kernel (nanoda is not run, and upstream disables it).
 - It does not establish the trustworthiness of the Mathlib cache or the toolchain.
+
+## Phase 2 (2026-11-29 10:55–11:19Z): official Comparator in a sandbox, P1–P3 all pass
+
+Log: `logs/phase2-20261129T105504Z/`. Tools and sandbox follow PLAN amendment b:
+
+- comparator `d03acab` (tag v4.34.0);
+- lean4export `076e8e5` (tag v4.34.0) with only `lean-toolchain` changed to
+  v4.34.1. The user built it; the log records `dirty= M lean-toolchain`;
+- landrun on Landlock, plus the systemd guard `RestrictAddressFamilies=~AF_UNIX`;
+- a fresh project with no `.lake/build`. All 593 source files match the
+  upstream pin by sha256, and `comparator.json` is upstream's `MatrixExponent.json`
+  unchanged.
+
+Results:
+
+- **P1 PASS** (rc 0, 20 min 18 s, CPU 1 h 58 min). The first compilation ran inside
+  the sandbox and completed 9515 jobs. Comparator exported the three theorems,
+  then reported "Lean default kernel accepts the solution", "Your solution is okay!"
+  and "Finished with result: success".
+- **P3 PASS** (rc 1). With `Classical.choice` removed from `permitted_axioms`:
+  "Illegal axiom detected: 'Classical.choice'".
+- **P2 PASS** (rc 1). With `9/4` changed to `8/4` in the challenge only:
+  "Challenge and solution theorem statement do not match:
+  'OAI.LinearAlgebra.SpectralBooks.square_exponent'". The challenge was restored
+  afterwards and the sources hash check passed.
+
+Both controls were rejected with the expected diagnostic, not with a compile error.
+
+Limits of this run:
+
+- landrun warns that Landlock ABI v7 leaves pathname UNIX sockets and UDP
+  unrestricted. UNIX sockets are covered only by the systemd guard; UDP is not
+  covered.
+- Only the Lean default kernel was used (nanoda was not run).
+- systemd's "Memory peak: 256.0K" is the wrapper's own accounting, not the
+  build's. The sampler's peak RssAnon was about 4.2 GB.

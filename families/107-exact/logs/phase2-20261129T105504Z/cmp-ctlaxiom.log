@@ -1,0 +1,26 @@
+Running as unit: m107x-cmp-ctlaxiom-401.service; invocation ID: 8063b75c601a466d88b711fefa897fdc
+Building ComparatorChallenges.MatrixExponent
+[landrun:warn] 2026/11/29 06:15:29 kernel supports Landlock ABI v7, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.MatrixExponent
+warning: ComparatorChallenges/MatrixExponent.lean:107:8: declaration uses `sorry`
+warning: ComparatorChallenges/MatrixExponent.lean:118:8: declaration uses `sorry`
+warning: ComparatorChallenges/MatrixExponent.lean:123:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/11/29 06:15:34 kernel supports Landlock ABI v7, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.LinearAlgebra.SpectralBooks.square_exponent, OAI.LinearAlgebra.SpectralBooks.dual_exponent, OAI.LinearAlgebra.SpectralBooks.rectangular_exponent, propext, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.MatrixExponent
+Building OAI.LinearAlgebra.SpectralBooks.ExactExponent
+[landrun:warn] 2026/11/29 06:15:40 kernel supports Landlock ABI v7, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [9493/9515] Replayed OAI.LinearAlgebra.MatrixMultiplication.Model
+warning: OAI/LinearAlgebra/MatrixMultiplication/Model.lean:37:7: `eval.match_1` refers to an auto-generated auxiliary declaration. These are not stable across refactors; consider using a different approach.
+
+Note: This linter can be disabled with `set_option linter.auxLemma false`
+Build completed successfully (9515 jobs).
+[landrun:warn] 2026/11/29 06:15:45 kernel supports Landlock ABI v7, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.LinearAlgebra.SpectralBooks.square_exponent, OAI.LinearAlgebra.SpectralBooks.dual_exponent, OAI.LinearAlgebra.SpectralBooks.rectangular_exponent, propext, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.LinearAlgebra.SpectralBooks.ExactExponent
+uncaught exception: Illegal axiom detected: 'Classical.choice'
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 1min 40.109s
+CPU time consumed: 1min 53.081s
+Memory peak: 256.0K
+Memory swap peak: 0B

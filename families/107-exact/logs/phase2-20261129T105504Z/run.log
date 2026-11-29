@@ -1,0 +1,74 @@
+== 2026-11-29T10:55:04Z phase 2 start, logs in /home/berna/dev/oai-math-recheck/families/107-exact/logs/phase2-20261129T105504Z
+comparator d03acab154d269c06e60e4de7e4cc85deebff94b
+lean4export 076e8e57707e813375e8f9da8bf989799ace9680 toolchain=leanprover/lean4:v4.34.1 dirty= M lean-toolchain 
+landrun af771b33b81d0273
+sources == upstream @ pin: PASS (593 files)
+{
+  "challenge_module": "ComparatorChallenges.MatrixExponent",
+  "solution_module": "OAI.LinearAlgebra.SpectralBooks.ExactExponent",
+  "theorem_names": [
+    "OAI.LinearAlgebra.SpectralBooks.square_exponent",
+    "OAI.LinearAlgebra.SpectralBooks.dual_exponent",
+    "OAI.LinearAlgebra.SpectralBooks.rectangular_exponent"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": false
+}
+== 2026-11-29T10:55:10Z P1 main Comparator (first compilation of the project, inside the sandbox)
+CMP[main] rc=0 wall=1219s
+Build completed successfully (9515 jobs).
+[landrun:warn] 2026/11/29 06:10:06 kernel supports Landlock ABI v7, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.LinearAlgebra.SpectralBooks.square_exponent, OAI.LinearAlgebra.SpectralBooks.dual_exponent, OAI.LinearAlgebra.SpectralBooks.rectangular_exponent, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.LinearAlgebra.SpectralBooks.ExactExponent
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 20min 18.159s
+CPU time consumed: 1h 57min 41.235s
+Memory peak: 256.0K
+Memory swap peak: 0B
+P1 rc=0
+== 2026-11-29T11:15:29Z P3 control: Classical.choice removed from permitted_axioms
+CMP[ctlaxiom] rc=1 wall=100s
+warning: OAI/LinearAlgebra/MatrixMultiplication/Model.lean:37:7: `eval.match_1` refers to an auto-generated auxiliary declaration. These are not stable across refactors; consider using a different approach.
+Note: This linter can be disabled with `set_option linter.auxLemma false`
+Build completed successfully (9515 jobs).
+[landrun:warn] 2026/11/29 06:15:45 kernel supports Landlock ABI v7, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.LinearAlgebra.SpectralBooks.square_exponent, OAI.LinearAlgebra.SpectralBooks.dual_exponent, OAI.LinearAlgebra.SpectralBooks.rectangular_exponent, propext, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.LinearAlgebra.SpectralBooks.ExactExponent
+uncaught exception: Illegal axiom detected: 'Classical.choice'
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 1min 40.109s
+CPU time consumed: 1min 53.081s
+Memory peak: 256.0K
+Memory swap peak: 0B
+P3 rc=1 (expect nonzero + axiom diagnostic)
+Running as unit: m107x-cmp-ctlaxiom-401.service; invocation ID: 8063b75c601a466d88b711fefa897fdc
+uncaught exception: Illegal axiom detected: 'Classical.choice'
+== 2026-11-29T11:17:09Z P2 control: square_exponent 9/4 -> 8/4 in the challenge only
+107:theorem square_exponent (F : Type*) [Field F] : formalOmega F 1 1 1 = (8 : ℝ) / 4 := by
+CMP[ctlstmt] rc=1 wall=106s
+warning: OAI/LinearAlgebra/MatrixMultiplication/Model.lean:37:7: `eval.match_1` refers to an auto-generated auxiliary declaration. These are not stable across refactors; consider using a different approach.
+Note: This linter can be disabled with `set_option linter.auxLemma false`
+Build completed successfully (9515 jobs).
+[landrun:warn] 2026/11/29 06:17:30 kernel supports Landlock ABI v7, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.LinearAlgebra.SpectralBooks.square_exponent, OAI.LinearAlgebra.SpectralBooks.dual_exponent, OAI.LinearAlgebra.SpectralBooks.rectangular_exponent, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.LinearAlgebra.SpectralBooks.ExactExponent
+uncaught exception: Challenge and solution theorem statement do not match: 'OAI.LinearAlgebra.SpectralBooks.square_exponent'
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 1min 46.347s
+CPU time consumed: 2min 159ms
+Memory peak: 256.0K
+Memory swap peak: 0B
+P2 rc=1 (expect nonzero + statement mismatch)
+warning: OAI/LinearAlgebra/MatrixMultiplication/Model.lean:37:7: `eval.match_1` refers to an auto-generated auxiliary declaration. These are not stable across refactors; consider using a different approach.
+uncaught exception: Challenge and solution theorem statement do not match: 'OAI.LinearAlgebra.SpectralBooks.square_exponent'
+challenge restored, sources PASS
+peak RssAnon kB: 4177104
+== 2026-11-29T11:18:55Z PHASE2_DONE
