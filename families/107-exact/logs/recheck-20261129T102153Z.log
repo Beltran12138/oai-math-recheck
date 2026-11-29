@@ -1,0 +1,25 @@
+== 2026-11-29T10:21:53Z start; harness HEAD 5a945aa
+
+==> fetching OAI/LinearAlgebra/SpectralBooks from openai/math @ 3344da59991e
+    840 files, 84747 lines
+
+==> import closure of: OAI.LinearAlgebra.SpectralBooks.ExactExponent ComparatorChallenges.MatrixExponent
+    closure modules: 593
+          1  ComparatorChallenges/MatrixExponent
+        514  OAI/LinearAlgebra/MatrixExponent
+         22  OAI/LinearAlgebra/MatrixMultiplication
+         28  OAI/LinearAlgebra/SpectralBooks
+         28  OAI/LinearAlgebra/TensorSpectrum
+    external import roots: Lean Mathlib
+    missing (imported but no file): none
+    closure size: 11369850 bytes, 257907 lines
+
+==> checking the family imports nothing beyond Mathlib
+    ok: Mathlib only
+
+==> assembling a minimal Lake project
+    copied 592 closure modules (not whole directories)
+    mathlib -> d13f23b723b8  (read from upstream manifest)
+    no audit files for this family -- build-only re-check
+
+==> lake exe cache get
