@@ -106,13 +106,18 @@ for d in ${EXTRA_DIRS:-}; do
   SELF_PREFIXES="$SELF_PREFIXES ${d//\//.}"
   DIRS="$DIRS $SRC/$d"
 done
+# Lean's module system adds `public import`, `public meta import`, `import all`.
+# Matching only '^import ' let those lines through unchecked (families 383/384).
+IMPORT_RE='^\s*((public|private)\s+)?(meta\s+)?import\s'
 if [ -n "${CLOSURE_ROOTS:-}" ]; then
-  SCAN() { sed 's|\.|/|g; s|^|'"$SRC"'/|; s|$|.lean|' "$UP/closure.txt" | xargs grep -h '^import '; }
+  SCAN() { sed 's|\.|/|g; s|^|'"$SRC"'/|; s|$|.lean|' "$UP/closure.txt" | xargs grep -hE "$IMPORT_RE"; }
 else
-  SCAN() { find $DIRS -name '*.lean' -exec grep -h '^import ' {} +; }
+  SCAN() { find $DIRS -name '*.lean' -exec grep -hE "$IMPORT_RE" {} +; }
 fi
+# Strip the module-system keywords so `import all X` yields X, not "all".
 BAD=$(SCAN \
-      | awk '{print $2}' | sort -u \
+      | sed -E 's/^\s*((public|private)\s+)?(meta\s+)?import\s+(all\s+)?//' \
+      | awk '{print $1}' | sort -u \
       | grep -vE '^(Init|Lean|Std|Mathlib|Batteries|Aesop|Qq|Plausible|ImportGraph|LeanSearchClient|ProofWidgets)(\.|$)' \
       | awk -v P="$SELF_PREFIXES" 'BEGIN { n = split(P, p, " ") }
              { for (i = 1; i <= n; i++) if ($0 == p[i] || index($0, p[i] ".") == 1) next; print }' \

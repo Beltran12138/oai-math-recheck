@@ -10,7 +10,10 @@ from pathlib import Path
 
 up = Path(sys.argv[1]); roots = sys.argv[2:]
 lean = up / "lean"
-IMP = re.compile(r"^import\s+(\S+)", re.M)
+# Lean module-system forms too: `public import X`, `public meta import X`,
+# `import all X`.  A bare-`import` pattern silently drops them, under-counting
+# the closure (502 of 1,082 modules for family 384 on 0a7d702).
+IMP = re.compile(r"^\s*(?:(?:public|private)\s+)?(?:meta\s+)?import\s+(?:all\s+)?(\S+)", re.M)
 
 def path_of(m):  # OAI.A.B -> lean/OAI/A/B.lean ; ComparatorChallenges.X likewise
     return lean / (m.replace(".", "/") + ".lean")
