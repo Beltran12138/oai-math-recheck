@@ -143,6 +143,32 @@ what a pass does not show.
   - We found the exact rectangular formula and `α = 1/2` in no manuscript; the
     paper itself states `1/2 ≤ α ≤ 2/3`.
   - Same gate results on a GitHub-hosted x86_64 runner, run [46257533198](https://github.com/Beltran12138/oai-math-recheck/actions/runs/46257533198) (28m59s build).
+- [**384**](families/384/README.md), the Riemann hypothesis (Mathlib's own
+  `RiemannHypothesis`), GRH for primitive Dirichlet characters, and ERH for every
+  number field. December 12 release, checked at upstream `0a7d702`.
+  - The import closure has 1,081 modules and about 200k lines, and is Mathlib-only.
+  - Gates A, B, C and E pass on a GitHub-hosted x86_64 runner, run
+    [49309795228](https://github.com/Beltran12138/oai-math-recheck/actions/runs/49309795228),
+    with a 17m14s build.
+  - Gate F's hits were reviewed by hand. They are 6 elaborator
+    `respectTransparency` options, 2 mentions in prose, and 9 tactic definitions.
+    None bypasses the kernel.
+  - Covers 3 of the family's 5 comparator statements.
+  - No second kernel and no sandbox.
+  - Not the first claim of this result: the preprint itself cites Alpöge's
+    Claude-assisted announcement and disclaims priority.
+- [**383**](families/383/README.md), the classical abc conjecture (three standard
+  forms). Same upstream commit.
+  - The import closure has 507 modules.
+  - Gates A, B, C and E pass, run
+    [49309815052](https://github.com/Beltran12138/oai-math-recheck/actions/runs/49309815052),
+    with a 7m28s build.
+  - Gate F's 3 hits are a comment and one tactic.
+  - Covers 3 of 14 statements; the effective, Vojta and Zilber–Pink statements
+    are unchecked.
+  - Getting these two to build exposed a harness bug: the closure walk and the
+    admissibility scan ignored `public import`, which is the Lean module-system
+    syntax this release is written in. Fixed in `80106db`.
 
 ## What family 325 actually claims — read this before quoting any of it
 

@@ -1,0 +1,344 @@
+recheck (383)	Set up job	﻿2026-12-14T14:31:08.6850124Z Current runner version: '2.338.2'
+recheck (383)	Set up job	2026-12-14T14:31:08.6878970Z ##[group]Runner Image Provisioner
+recheck (383)	Set up job	2026-12-14T14:31:08.6879965Z Hosted Compute Agent
+recheck (383)	Set up job	2026-12-14T14:31:08.6880708Z Version: 20261111.635
+recheck (383)	Set up job	2026-12-14T14:31:08.6881456Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+recheck (383)	Set up job	2026-12-14T14:31:08.6882360Z Build Date: 2026-11-11T01:49:01Z
+recheck (383)	Set up job	2026-12-14T14:31:08.6883361Z Worker ID: {bde66506-70a9-4f53-9d75-95ae15e17f9f}
+recheck (383)	Set up job	2026-12-14T14:31:08.6884377Z Region: centralus
+recheck (383)	Set up job	2026-12-14T14:31:08.6885186Z Cloud: Azure
+recheck (383)	Set up job	2026-12-14T14:31:08.6885861Z ##[endgroup]
+recheck (383)	Set up job	2026-12-14T14:31:08.6887611Z ##[group]Operating System
+recheck (383)	Set up job	2026-12-14T14:31:08.6888447Z Ubuntu
+recheck (383)	Set up job	2026-12-14T14:31:08.6889072Z 26.04.1
+recheck (383)	Set up job	2026-12-14T14:31:08.6889789Z LTS
+recheck (383)	Set up job	2026-12-14T14:31:08.6890431Z ##[endgroup]
+recheck (383)	Set up job	2026-12-14T14:31:08.6891067Z ##[group]Runner Image
+recheck (383)	Set up job	2026-12-14T14:31:08.6891964Z Image: ubuntu-26.04
+recheck (383)	Set up job	2026-12-14T14:31:08.6892681Z Version: 20261129.15.1
+recheck (383)	Set up job	2026-12-14T14:31:08.6894320Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+recheck (383)	Set up job	2026-12-14T14:31:08.6896440Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+recheck (383)	Set up job	2026-12-14T14:31:08.6897793Z ##[endgroup]
+recheck (383)	Set up job	2026-12-14T14:31:08.6899226Z ##[group]GITHUB_TOKEN Permissions
+recheck (383)	Set up job	2026-12-14T14:31:08.6902182Z Contents: read
+recheck (383)	Set up job	2026-12-14T14:31:08.6902908Z Metadata: read
+recheck (383)	Set up job	2026-12-14T14:31:08.6904181Z Packages: read
+recheck (383)	Set up job	2026-12-14T14:31:08.6904856Z ##[endgroup]
+recheck (383)	Set up job	2026-12-14T14:31:08.6907310Z Secret source: Actions
+recheck (383)	Set up job	2026-12-14T14:31:08.6908401Z Cache mode: write
+recheck (383)	Set up job	2026-12-14T14:31:08.6909463Z Prepare workflow directory
+recheck (383)	Set up job	2026-12-14T14:31:08.7198198Z Prepare all required actions
+recheck (383)	Set up job	2026-12-14T14:31:08.7261151Z Getting action download info
+recheck (383)	Set up job	2026-12-14T14:31:09.0769195Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+recheck (383)	Set up job	2026-12-14T14:31:09.1554092Z Download action repository 'actions/upload-artifact@v7' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+recheck (383)	Set up job	2026-12-14T14:31:09.3235593Z Complete job name: recheck (383)
+recheck (383)	Run actions/checkout@v7	﻿2026-12-14T14:31:09.3961627Z ##[group]Run actions/checkout@v7
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.3962446Z with:
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.3962878Z   repository: Beltran12138/oai-math-recheck
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.3966637Z   token: ***
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.3967028Z   ssh-strict: true
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.3967433Z   ssh-user: git
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.3967842Z   persist-credentials: true
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.3968277Z   clean: true
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.3968696Z   sparse-checkout-cone-mode: true
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.3969164Z   fetch-depth: 1
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.3969554Z   fetch-tags: false
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.3969949Z   show-progress: true
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.3970367Z   lfs: false
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.3970734Z   submodules: false
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.3971138Z   set-safe-directory: true
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.3971585Z   allow-unsafe-pr-checkout: false
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.3972224Z ##[endgroup]
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6240280Z Syncing repository: Beltran12138/oai-math-recheck
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6242022Z ##[group]Getting Git version info
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6242769Z Working directory is '/home/runner/work/oai-math-recheck/oai-math-recheck'
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6244422Z [command]/usr/bin/git version
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6269534Z git version 2.56.1
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6288670Z ##[endgroup]
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6301316Z Temporarily overriding HOME='/home/runner/work/_temp/634cf792-3b87-417a-a60b-f1afc8912c2f' before making global git config changes
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6303152Z Adding repository directory to the temporary git global config as a safe directory
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6306632Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/oai-math-recheck/oai-math-recheck
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6368075Z Deleting the contents of '/home/runner/work/oai-math-recheck/oai-math-recheck'
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6370908Z ##[group]Determining repository object format
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6372197Z ##[endgroup]
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6373037Z ##[group]Initializing the repository
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6376715Z [command]/usr/bin/git init /home/runner/work/oai-math-recheck/oai-math-recheck
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6474750Z hint: Using 'master' as the name for the initial branch. This default branch name
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6476125Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6477052Z hint: to use in all of your new repositories, which will suppress this warning,
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6477690Z hint: call:
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6478043Z hint:
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6478613Z hint: 	git config --global init.defaultBranch <name>
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6479453Z hint:
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6480225Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6481469Z hint: 'development'. The just-created branch can be renamed via this command:
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6482447Z hint:
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6482969Z hint: 	git branch -m <name>
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6483385Z hint:
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6484173Z hint: Disable this message with "git config set advice.defaultBranchName false"
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6485164Z Initialized empty Git repository in /home/runner/work/oai-math-recheck/oai-math-recheck/.git/
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6496451Z [command]/usr/bin/git remote add origin https://github.com/Beltran12138/oai-math-recheck
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6554313Z ##[endgroup]
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6555365Z ##[group]Disabling automatic garbage collection
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6556291Z [command]/usr/bin/git config --local gc.auto 0
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6648211Z ##[endgroup]
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6663422Z ##[group]Setting up auth
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6667784Z Removing SSH command configuration
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6669284Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.6672832Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.7083341Z Removing HTTP extra header
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.7090013Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.7129619Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.7389448Z Removing includeIf entries pointing to credentials config files
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.7394452Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.7428008Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.7694766Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-21c7b9f0-f54d-42c6-89f6-da9f32f52a3a.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.7729410Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/oai-math-recheck/oai-math-recheck/.git.path /home/runner/work/_temp/git-credentials-21c7b9f0-f54d-42c6-89f6-da9f32f52a3a.config
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.7759860Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/oai-math-recheck/oai-math-recheck/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-21c7b9f0-f54d-42c6-89f6-da9f32f52a3a.config
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.7790973Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-21c7b9f0-f54d-42c6-89f6-da9f32f52a3a.config
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.7820150Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-21c7b9f0-f54d-42c6-89f6-da9f32f52a3a.config
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.7847542Z ##[endgroup]
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.7848607Z ##[group]Fetching the repository
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:09.7854325Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +80106db0b4b0b512ff6398d18af5eb1883b0cbbc:refs/remotes/origin/main
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:10.1998046Z From https://github.com/Beltran12138/oai-math-recheck
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:10.2000307Z  * [new ref]         80106db0b4b0b512ff6398d18af5eb1883b0cbbc -> origin/main
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:10.2006775Z [command]/usr/bin/git branch --list --remote origin/main
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:10.2033246Z   origin/main
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:10.2041848Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:10.2065453Z 80106db0b4b0b512ff6398d18af5eb1883b0cbbc
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:10.2069002Z ##[endgroup]
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:10.2070001Z ##[group]Determining the checkout info
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:10.2071058Z ##[endgroup]
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:10.2074355Z [command]/usr/bin/git sparse-checkout disable
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:10.2127375Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:10.2158971Z ##[group]Checking out the ref
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:10.2162244Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:10.2316754Z Switched to a new branch 'main'
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:10.2320956Z branch 'main' set up to track 'origin/main'.
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:10.2329695Z ##[endgroup]
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:10.2376942Z [command]/usr/bin/git log -1 --format=%H
+recheck (383)	Run actions/checkout@v7	2026-12-14T14:31:10.2404478Z 80106db0b4b0b512ff6398d18af5eb1883b0cbbc
+recheck (383)	install elan	﻿2026-12-14T14:31:10.2644695Z ##[group]Run curl -sSfL https://github.com/leanprover/elan/releases/download/v4.1.2/elan-x86_64-unknown-linux-gnu.tar.gz \
+recheck (383)	install elan	2026-12-14T14:31:10.2647767Z ^[[36;1mcurl -sSfL https://github.com/leanprover/elan/releases/download/v4.1.2/elan-x86_64-unknown-linux-gnu.tar.gz \^[[0m
+recheck (383)	install elan	2026-12-14T14:31:10.2649765Z ^[[36;1m  | tar xz^[[0m
+recheck (383)	install elan	2026-12-14T14:31:10.2650731Z ^[[36;1m./elan-init -y --default-toolchain none^[[0m
+recheck (383)	install elan	2026-12-14T14:31:10.2651951Z ^[[36;1mecho "$HOME/.elan/bin" >> "$GITHUB_PATH"^[[0m
+recheck (383)	install elan	2026-12-14T14:31:10.2686484Z shell: /usr/bin/bash -e {0}
+recheck (383)	install elan	2026-12-14T14:31:10.2687477Z ##[endgroup]
+recheck (383)	disk and memory available	﻿2026-12-14T14:31:10.6741894Z ##[group]Run df -h / | tail -1
+recheck (383)	disk and memory available	2026-12-14T14:31:10.6742871Z ^[[36;1mdf -h / | tail -1^[[0m
+recheck (383)	disk and memory available	2026-12-14T14:31:10.6743938Z ^[[36;1mfree -g | head -2^[[0m
+recheck (383)	disk and memory available	2026-12-14T14:31:10.6780079Z shell: /usr/bin/bash -e {0}
+recheck (383)	disk and memory available	2026-12-14T14:31:10.6781040Z ##[endgroup]
+recheck (383)	disk and memory available	2026-12-14T14:31:10.6879048Z /dev/root       145G   58G   87G  40% /
+recheck (383)	disk and memory available	2026-12-14T14:31:10.6907401Z                total        used        free      shared  buff/cache   available
+recheck (383)	disk and memory available	2026-12-14T14:31:10.6909418Z Mem:              15           0          14           0           0          14
+recheck (383)	recheck	﻿2026-12-14T14:31:10.7064293Z ##[group]Run if [ -n "$UPSTREAM_SHA_IN" ]; then export UPSTREAM_SHA="$UPSTREAM_SHA_IN"; fi
+recheck (383)	recheck	2026-12-14T14:31:10.7066225Z ^[[36;1mif [ -n "$UPSTREAM_SHA_IN" ]; then export UPSTREAM_SHA="$UPSTREAM_SHA_IN"; fi^[[0m
+recheck (383)	recheck	2026-12-14T14:31:10.7067921Z ^[[36;1m# No chmod here on purpose: the scripts must be executable straight^[[0m
+recheck (383)	recheck	2026-12-14T14:31:10.7069505Z ^[[36;1m# from a clone, exactly as the README tells readers to run them.^[[0m
+recheck (383)	recheck	2026-12-14T14:31:10.7070760Z ^[[36;1m./recheck.sh "$FAMILY"^[[0m
+recheck (383)	recheck	2026-12-14T14:31:10.7103741Z shell: /usr/bin/bash -e {0}
+recheck (383)	recheck	2026-12-14T14:31:10.7104599Z env:
+recheck (383)	recheck	2026-12-14T14:31:10.7105266Z   FAMILY: 383
+recheck (383)	recheck	2026-12-14T14:31:10.7105956Z   UPSTREAM_SHA_IN: 
+recheck (383)	recheck	2026-12-14T14:31:10.7106661Z ##[endgroup]
+recheck (383)	recheck	2026-12-14T14:31:10.7216797Z 
+recheck (383)	recheck	2026-12-14T14:31:10.7217914Z ==> fetching OAI/NumberTheory/ABC from openai/math @ 0a7d702ba75d
+recheck (383)	recheck	2026-12-14T14:31:15.8228657Z     332 files, 36077 lines
+recheck (383)	recheck	2026-12-14T14:31:15.8229087Z 
+recheck (383)	recheck	2026-12-14T14:31:15.8229364Z ==> import closure of: OAI.NumberTheory.ABC.Main ComparatorChallenges.ClassicalABC
+recheck (383)	recheck	2026-12-14T14:31:15.9455677Z     closure modules: 508
+recheck (383)	recheck	2026-12-14T14:31:15.9456316Z           1  ComparatorChallenges/ClassicalABC
+recheck (383)	recheck	2026-12-14T14:31:15.9456789Z           1  OAI/LinearAlgebra/Determinant
+recheck (383)	recheck	2026-12-14T14:31:15.9457235Z           1  OAI/LinearAlgebra/Unitriangular
+recheck (383)	recheck	2026-12-14T14:31:15.9457616Z         239  OAI/NumberTheory/ABC
+recheck (383)	recheck	2026-12-14T14:31:15.9458055Z          45  OAI/NumberTheory/ExtendedRiemannHypothesis
+recheck (383)	recheck	2026-12-14T14:31:15.9458521Z         220  OAI/NumberTheory/Transcendence
+recheck (383)	recheck	2026-12-14T14:31:15.9458954Z           1  OAI/RingTheory/AdditivePolynomial
+recheck (383)	recheck	2026-12-14T14:31:15.9459963Z     external import roots: Lean Mathlib
+recheck (383)	recheck	2026-12-14T14:31:15.9460399Z     missing (imported but no file): none
+recheck (383)	recheck	2026-12-14T14:31:15.9460769Z     closure size: 4130007 bytes, 104568 lines
+recheck (383)	recheck	2026-12-14T14:31:15.9461172Z 
+recheck (383)	recheck	2026-12-14T14:31:15.9461360Z ==> checking the family imports nothing beyond Mathlib
+recheck (383)	recheck	2026-12-14T14:31:15.9634950Z     ok: Mathlib only
+recheck (383)	recheck	2026-12-14T14:31:15.9635423Z 
+recheck (383)	recheck	2026-12-14T14:31:15.9635621Z ==> assembling a minimal Lake project
+recheck (383)	recheck	2026-12-14T14:31:20.3414006Z     copied 507 closure modules (not whole directories)
+recheck (383)	recheck	2026-12-14T14:31:20.3674053Z     mathlib -> d13f23b723b8  (read from upstream manifest)
+recheck (383)	recheck	2026-12-14T14:31:20.3703207Z     no audit files for this family -- build-only re-check
+recheck (383)	recheck	2026-12-14T14:31:20.3703547Z 
+recheck (383)	recheck	2026-12-14T14:31:20.3703788Z ==> lake exe cache get
+recheck (383)	recheck	2026-12-14T14:33:04.2985912Z 
+recheck (383)	recheck	2026-12-14T14:33:04.2986751Z ==> lake build OAI   (this is OpenAI's proof; none of our code is in it)
+recheck (383)	recheck	2026-12-14T14:40:32.8836053Z     exit=0  wall=7m28s
+recheck (383)	recheck	2026-12-14T14:40:32.8836767Z 
+recheck (383)	recheck	2026-12-14T14:40:32.8837079Z ==> handing off to audit.sh
+recheck (383)	recheck	2026-12-14T14:40:32.8922563Z 
+recheck (383)	recheck	2026-12-14T14:40:32.8922885Z --- gate A: OpenAI's proof compiles
+recheck (383)	recheck	2026-12-14T14:40:32.9617892Z     PASS  507/507 modules compiled (239 built this run), exit 0, wall 7m28s
+recheck (383)	recheck	2026-12-14T14:40:36.1146422Z 
+recheck (383)	recheck	2026-12-14T14:40:36.1147120Z --- gate B: the headline theorems rest on no axiom beyond the standard three
+recheck (383)	recheck	2026-12-14T14:40:36.1147688Z       'OAI.NumberTheory.ABC.abc' depends on axioms: [propext, Classical.choice, Quot.sound]
+recheck (383)	recheck	2026-12-14T14:40:36.1148292Z       'OAI.NumberTheory.ABC.abc.variants.lt_constant_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+recheck (383)	recheck	2026-12-14T14:40:36.1148877Z       'OAI.NumberTheory.ABC.abc.variants.quality' depends on axioms: [propext, Classical.choice, Quot.sound]
+recheck (383)	recheck	2026-12-14T14:40:36.1301067Z     PASS  3/3 theorems: [propext, Classical.choice, Quot.sound], no sorry
+recheck (383)	recheck	2026-12-14T14:40:36.1301483Z 
+recheck (383)	recheck	2026-12-14T14:40:36.1301699Z --- gate C: what is proved is the statement in the comparator challenge
+recheck (383)	recheck	2026-12-14T14:40:53.1248114Z     PASS  6 constants identical after elaboration (types, universe params, definition bodies)
+recheck (383)	recheck	2026-12-14T14:40:53.1248736Z 
+recheck (383)	recheck	2026-12-14T14:40:53.1249027Z --- gate D: definitions compared against the challenge are verbatim the challenge's
+recheck (383)	recheck	2026-12-14T14:40:53.1249706Z     SKIP  family.conf does not declare COPIED_DEFS / COPIED_INTO / CHALLENGE
+recheck (383)	recheck	2026-12-14T14:40:53.1250053Z 
+recheck (383)	recheck	2026-12-14T14:40:53.1250662Z --- gate E: negative control: a wrong constant must be rejected
+recheck (383)	recheck	2026-12-14T14:41:05.1729938Z     PASS  rejected: differs in OAI.NumberTheory.ABC.abc 
+recheck (383)	recheck	2026-12-14T14:41:05.1745624Z 
+recheck (383)	recheck	2026-12-14T14:41:05.1747458Z --- gate F: no kernel bypass, no custom axioms, dependencies untouched
+recheck (383)	recheck	2026-12-14T14:41:05.3258977Z       set_option, benign     29  (resource limits / autoImplicit / linter / quotPrecheck; not failed)
+recheck (383)	recheck	2026-12-14T14:41:05.3362172Z       set_option, other      1
+recheck (383)	recheck	2026-12-14T14:41:05.3473243Z       ^axiom                 0
+recheck (383)	recheck	2026-12-14T14:41:05.3568660Z       native_decide          0
+recheck (383)	recheck	2026-12-14T14:41:05.3674166Z       \bunsafe\b             0
+recheck (383)	recheck	2026-12-14T14:41:05.3764571Z       implemented_by         0
+recheck (383)	recheck	2026-12-14T14:41:05.3858614Z       @\[extern              0
+recheck (383)	recheck	2026-12-14T14:41:05.3944082Z       Lean\.ofReduceBool     0
+recheck (383)	recheck	2026-12-14T14:41:05.4050117Z       #exit                  0
+recheck (383)	recheck	2026-12-14T14:41:06.0783930Z       macro/elab/syntax      2
+recheck (383)	recheck	2026-12-14T14:41:06.0809673Z       code: OAI/NumberTheory/Transcendence/Tensor/Diagonal/Bound.lean:394: syntax (name := diagBound) "diag_bound " term:max (" [" term
+recheck (383)	recheck	2026-12-14T14:41:06.0810495Z       code: OAI/NumberTheory/Transcendence/Tensor/Diagonal/Bound.lean:396: elab_rules : tactic
+recheck (383)	recheck	2026-12-14T14:41:06.0813769Z     FAIL  present, needs a human look: set_option(1) macro/elab/syntax(2)
+recheck (383)	recheck	2026-12-14T14:41:06.3614738Z     PASS  all Lake packages match their pinned revisions
+recheck (383)	recheck	2026-12-14T14:41:06.3644923Z       toolchain: leanprover/lean4:v4.34.1
+recheck (383)	recheck	2026-12-14T14:41:06.3645466Z 
+recheck (383)	recheck	2026-12-14T14:41:06.3645967Z --- gate G: log lines the write-up quotes are really in the archived logs
+recheck (383)	recheck	2026-12-14T14:41:06.3647178Z     SKIP  no family README or no archived logs
+recheck (383)	recheck	2026-12-14T14:41:06.3647550Z 
+recheck (383)	recheck	2026-12-14T14:41:06.3647773Z ===> family 383: SOME GATES FAILED
+recheck (383)	recheck	2026-12-14T14:41:06.3648408Z      logs: /home/runner/work/oai-math-recheck/oai-math-recheck/.work/383/proj/{build,axioms,verify}.log
+recheck (383)	recheck	2026-12-14T14:41:06.4357607Z ##[error]Process completed with exit code 1.
+recheck (383)	build log	﻿2026-12-14T14:41:06.4461288Z ##[group]Run tail -60 .work/*/proj/build.log || true
+recheck (383)	build log	2026-12-14T14:41:06.4461640Z ^[[36;1mtail -60 .work/*/proj/build.log || true^[[0m
+recheck (383)	build log	2026-12-14T14:41:06.4523397Z shell: /usr/bin/bash -e {0}
+recheck (383)	build log	2026-12-14T14:41:06.4523735Z ##[endgroup]
+recheck (383)	build log	2026-12-14T14:41:06.4604535Z ✔ [4509/4541] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseABus (3.6s)
+recheck (383)	build log	2026-12-14T14:41:06.4605177Z ✔ [4511/4555] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostCargo (3.2s)
+recheck (383)	build log	2026-12-14T14:41:06.4605753Z ✔ [4512/4555] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Restrictions (2.2s)
+recheck (383)	build log	2026-12-14T14:41:06.4606350Z ✔ [4513/4555] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Joint.Convex (4.7s)
+recheck (383)	build log	2026-12-14T14:41:06.4606956Z ✔ [4514/4555] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchStraighten (4.1s)
+recheck (383)	build log	2026-12-14T14:41:06.4607804Z ✔ [4515/4555] Built OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Extraction (4.0s)
+recheck (383)	build log	2026-12-14T14:41:06.4608687Z ✔ [4516/4555] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarExpand (5.6s)
+recheck (383)	build log	2026-12-14T14:41:06.4609585Z ✔ [4519/4574] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseALoomHost (2.6s)
+recheck (383)	build log	2026-12-14T14:41:06.4610244Z ✔ [4520/4574] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseBRows (2.6s)
+recheck (383)	build log	2026-12-14T14:41:06.4610894Z ✔ [4522/4574] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseAWeave (2.6s)
+recheck (383)	build log	2026-12-14T14:41:06.4611446Z ✔ [4523/4574] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostPacket (3.5s)
+recheck (383)	build log	2026-12-14T14:41:06.4611904Z ✔ [4524/4574] Built OAI.NumberTheory.ABC.Cost.StackBoundSpec (3.0s)
+recheck (383)	build log	2026-12-14T14:41:06.4612322Z ✔ [4525/4574] Built OAI.NumberTheory.ABC.Cost.UpperBasic (3.3s)
+recheck (383)	build log	2026-12-14T14:41:06.4612751Z ✔ [4526/4574] Built OAI.NumberTheory.Transcendence.MumfordTate.L.Tape (2.3s)
+recheck (383)	build log	2026-12-14T14:41:06.4613173Z ✔ [4527/4574] Built OAI.NumberTheory.ABC.Cost.MarkedResult (5.4s)
+recheck (383)	build log	2026-12-14T14:41:06.4613965Z ✔ [4528/4574] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchFinish (3.4s)
+recheck (383)	build log	2026-12-14T14:41:06.4614735Z ✔ [4530/4574] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.API (3.0s)
+recheck (383)	build log	2026-12-14T14:41:06.4615251Z ✔ [4532/4574] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseBOutput (4.6s)
+recheck (383)	build log	2026-12-14T14:41:06.4615698Z ✔ [4533/4574] Built OAI.NumberTheory.ABC.Cost.RestoreDecoder (4.4s)
+recheck (383)	build log	2026-12-14T14:41:06.4616147Z ✔ [4534/4574] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarStep (6.7s)
+recheck (383)	build log	2026-12-14T14:41:06.4616587Z ✔ [4535/4574] Built OAI.NumberTheory.ABC.Cost.FocusPlay (2.4s)
+recheck (383)	build log	2026-12-14T14:41:06.4616952Z ✔ [4536/4574] Built OAI.NumberTheory.ABC.Cost.RestoreRoute (2.8s)
+recheck (383)	build log	2026-12-14T14:41:06.4617413Z ✔ [4537/4574] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseA (1.8s)
+recheck (383)	build log	2026-12-14T14:41:06.4617892Z ✔ [4538/4574] Built OAI.NumberTheory.ABC.Cost.FocusLower (3.2s)
+recheck (383)	build log	2026-12-14T14:41:06.4618324Z ✔ [4539/4574] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostVerify (2.7s)
+recheck (383)	build log	2026-12-14T14:41:06.4618810Z ✔ [4540/4574] Built OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Crossing (13s)
+recheck (383)	build log	2026-12-14T14:41:06.4619253Z ✔ [4542/4574] Built OAI.NumberTheory.ABC.Cost.UpperCold (3.2s)
+recheck (383)	build log	2026-12-14T14:41:06.4619631Z ✔ [4543/4574] Built OAI.NumberTheory.ABC.Cost.StackBoundProof (4.1s)
+recheck (383)	build log	2026-12-14T14:41:06.4620050Z ✔ [4544/4574] Built OAI.NumberTheory.Transcendence.MatrixApprox.Chain (3.0s)
+recheck (383)	build log	2026-12-14T14:41:06.4620516Z ✔ [4545/4574] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Direct (3.5s)
+recheck (383)	build log	2026-12-14T14:41:06.4620990Z ✔ [4547/4574] Built OAI.NumberTheory.Transcendence.Shared.KroneckerRank (2.4s)
+recheck (383)	build log	2026-12-14T14:41:06.4621423Z ✔ [4548/4574] Built OAI.NumberTheory.ABC.Cost.FocusResult (3.4s)
+recheck (383)	build log	2026-12-14T14:41:06.4622065Z ✔ [4549/4574] Built OAI.NumberTheory.ABC.Cost.RestoreTest (3.6s)
+recheck (383)	build log	2026-12-14T14:41:06.4622526Z ✔ [4550/4574] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostSimulate (2.9s)
+recheck (383)	build log	2026-12-14T14:41:06.4622996Z ✔ [4551/4574] Built OAI.NumberTheory.ABC.Cost.UpperMatrix (3.2s)
+recheck (383)	build log	2026-12-14T14:41:06.4623383Z ✔ [4552/4574] Built OAI.NumberTheory.ABC.Cost.StackBoundApply (4.5s)
+recheck (383)	build log	2026-12-14T14:41:06.4624235Z ✔ [4553/4574] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Admissible (3.9s)
+recheck (383)	build log	2026-12-14T14:41:06.4624779Z ✔ [4554/4574] Built OAI.NumberTheory.Transcendence.MatrixApprox.Coords (5.3s)
+recheck (383)	build log	2026-12-14T14:41:06.4625191Z ✔ [4555/4574] Built OAI.NumberTheory.ABC.Cost.UpperLift (5.5s)
+recheck (383)	build log	2026-12-14T14:41:06.4625645Z ✔ [4556/4574] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.TensorHeight (2.8s)
+recheck (383)	build log	2026-12-14T14:41:06.4626103Z ✔ [4557/4574] Built OAI.NumberTheory.ABC.Cost.RestoreResult (3.1s)
+recheck (383)	build log	2026-12-14T14:41:06.4626573Z ✔ [4558/4574] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Score (3.9s)
+recheck (383)	build log	2026-12-14T14:41:06.4627053Z ✔ [4559/4574] Built OAI.NumberTheory.ABC.Cost.UpperRecovery (4.4s)
+recheck (383)	build log	2026-12-14T14:41:06.4627464Z ✔ [4560/4574] Built OAI.NumberTheory.Transcendence.MatrixApprox.Tensor (4.5s)
+recheck (383)	build log	2026-12-14T14:41:06.4627958Z ✔ [4561/4574] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Wire (4.0s)
+recheck (383)	build log	2026-12-14T14:41:06.4628503Z ✔ [4562/4574] Built OAI.NumberTheory.Transcendence.Arith.Place.RelativeLemmas (8.6s)
+recheck (383)	build log	2026-12-14T14:41:06.4628951Z ✔ [4563/4574] Built OAI.NumberTheory.ABC.Cost.TailStackRank (2.5s)
+recheck (383)	build log	2026-12-14T14:41:06.4629416Z ✔ [4564/4574] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Relay (3.5s)
+recheck (383)	build log	2026-12-14T14:41:06.4629928Z ✔ [4565/4574] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Descent (3.7s)
+recheck (383)	build log	2026-12-14T14:41:06.4630350Z ✔ [4566/4574] Built OAI.NumberTheory.ABC.Cost.TailCuts (2.4s)
+recheck (383)	build log	2026-12-14T14:41:06.4630806Z ✔ [4567/4574] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Close (1.9s)
+recheck (383)	build log	2026-12-14T14:41:06.4631281Z ✔ [4568/4574] Built OAI.NumberTheory.ABC.Cost.TailRectangle (2.3s)
+recheck (383)	build log	2026-12-14T14:41:06.4631667Z ✔ [4569/4574] Built OAI.NumberTheory.ABC.HeightPrice.Close (2.2s)
+recheck (383)	build log	2026-12-14T14:41:06.4632044Z ✔ [4570/4574] Built OAI.NumberTheory.ABC.Cost.TailResult (2.1s)
+recheck (383)	build log	2026-12-14T14:41:06.4632391Z ✔ [4571/4574] Built OAI.NumberTheory.ABC.Cost.Main (1.6s)
+recheck (383)	build log	2026-12-14T14:41:06.4632738Z ✔ [4572/4574] Built OAI.NumberTheory.ABC.FiniteObstruction (1.7s)
+recheck (383)	build log	2026-12-14T14:41:06.4633089Z ✔ [4573/4574] Built OAI.NumberTheory.ABC.Main (1.8s)
+recheck (383)	build log	2026-12-14T14:41:06.4633358Z Build completed successfully (4574 jobs).
+recheck (383)	build log	2026-12-14T14:41:06.4633808Z BUILD_EXIT=0
+recheck (383)	build log	2026-12-14T14:41:06.4634017Z ELAPSED_SECONDS=448
+recheck (383)	logs	﻿2026-12-14T14:41:06.5422167Z ##[group]Run actions/upload-artifact@v7
+recheck (383)	logs	2026-12-14T14:41:06.5422517Z with:
+recheck (383)	logs	2026-12-14T14:41:06.5422713Z   name: logs-family-383
+recheck (383)	logs	2026-12-14T14:41:06.5422940Z   include-hidden-files: true
+recheck (383)	logs	2026-12-14T14:41:06.5423498Z   path: .work/*/proj/build.log
+recheck (383)	logs	.work/*/proj/cache.log
+recheck (383)	logs	.work/*/proj/axioms.log
+recheck (383)	logs	.work/*/proj/verify.log
+recheck (383)	logs	.work/*/proj/dump-*.txt
+recheck (383)	logs	.work/*/proj/dump-*.txt.err
+recheck (383)	logs	.work/*/proj/*-build.log
+recheck (383)	logs	
+recheck (383)	logs	2026-12-14T14:41:06.5424398Z   if-no-files-found: warn
+recheck (383)	logs	2026-12-14T14:41:06.5424611Z   compression-level: 6
+recheck (383)	logs	2026-12-14T14:41:06.5424803Z   overwrite: false
+recheck (383)	logs	2026-12-14T14:41:06.5424974Z   archive: true
+recheck (383)	logs	2026-12-14T14:41:06.5425167Z ##[endgroup]
+recheck (383)	logs	2026-12-14T14:41:06.7388523Z With the provided path, there will be 11 files uploaded
+recheck (383)	logs	2026-12-14T14:41:06.7391431Z Artifact name is valid!
+recheck (383)	logs	2026-12-14T14:41:06.7391882Z Root directory input is valid!
+recheck (383)	logs	2026-12-14T14:41:07.1247151Z Uploading artifact: logs-family-383.zip
+recheck (383)	logs	2026-12-14T14:41:07.1275532Z Beginning upload of artifact content to blob storage
+recheck (383)	logs	2026-12-14T14:41:07.5737631Z Uploaded bytes 13803
+recheck (383)	logs	2026-12-14T14:41:07.6242245Z Finished uploading artifact content to blob storage!
+recheck (383)	logs	2026-12-14T14:41:07.6242960Z SHA256 digest of uploaded artifact is 342b656c7907fe3497dee295be72bc1e6ca18f0b90de25e8cf88c218c40e6934
+recheck (383)	logs	2026-12-14T14:41:07.6243521Z Finalizing artifact upload
+recheck (383)	logs	2026-12-14T14:41:08.0780127Z Artifact logs-family-383 successfully finalized. Artifact ID 16764191465
+recheck (383)	logs	2026-12-14T14:41:08.0805572Z Artifact logs-family-383 has been successfully uploaded! Final size is 13803 bytes. Artifact ID is 16764191465
+recheck (383)	logs	2026-12-14T14:41:08.0807127Z Artifact download URL: https://github.com/Beltran12138/oai-math-recheck/actions/runs/49309815052/artifacts/16764191465
+recheck (383)	Post Run actions/checkout@v7	﻿2026-12-14T14:41:08.0988154Z Post job cleanup.
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.1751954Z [command]/usr/bin/git version
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.1791227Z git version 2.56.1
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.1823955Z Temporarily overriding HOME='/home/runner/work/_temp/fdacca2d-acef-433d-b0f6-f03fbda2bdb9' before making global git config changes
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.1825389Z Adding repository directory to the temporary git global config as a safe directory
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.1828208Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/oai-math-recheck/oai-math-recheck
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.2028491Z Removing SSH command configuration
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.2035885Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.2074762Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.2400956Z Removing HTTP extra header
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.2407332Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.2455518Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.2727032Z Removing includeIf entries pointing to credentials config files
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.2733822Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.2761894Z includeif.gitdir:/home/runner/work/oai-math-recheck/oai-math-recheck/.git.path
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.2762722Z includeif.gitdir:/home/runner/work/oai-math-recheck/oai-math-recheck/.git/worktrees/*.path
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.2763326Z includeif.gitdir:/github/workspace/.git.path
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.2764196Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.2770921Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/oai-math-recheck/oai-math-recheck/.git.path
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.2797013Z /home/runner/work/_temp/git-credentials-21c7b9f0-f54d-42c6-89f6-da9f32f52a3a.config
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.2806111Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/oai-math-recheck/oai-math-recheck/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-21c7b9f0\-f54d\-42c6\-89f6\-da9f32f52a3a\.config
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.2843202Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/oai-math-recheck/oai-math-recheck/.git/worktrees/*.path
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.2872714Z /home/runner/work/_temp/git-credentials-21c7b9f0-f54d-42c6-89f6-da9f32f52a3a.config
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.2881688Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/oai-math-recheck/oai-math-recheck/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-21c7b9f0\-f54d\-42c6\-89f6\-da9f32f52a3a\.config
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.2916118Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.2939447Z /github/runner_temp/git-credentials-21c7b9f0-f54d-42c6-89f6-da9f32f52a3a.config
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.2947998Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-21c7b9f0\-f54d\-42c6\-89f6\-da9f32f52a3a\.config
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.2984985Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.3009910Z /github/runner_temp/git-credentials-21c7b9f0-f54d-42c6-89f6-da9f32f52a3a.config
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.3017996Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-21c7b9f0\-f54d\-42c6\-89f6\-da9f32f52a3a\.config
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.3056861Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+recheck (383)	Post Run actions/checkout@v7	2026-12-14T14:41:08.3321997Z Removing credentials config '/home/runner/work/_temp/git-credentials-21c7b9f0-f54d-42c6-89f6-da9f32f52a3a.config'
+recheck (383)	Complete job	﻿2026-12-14T14:41:08.3493934Z Cleaning up orphan processes
