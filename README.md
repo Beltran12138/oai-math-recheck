@@ -143,6 +143,22 @@ what a pass does not show.
   - We found the exact rectangular formula and `α = 1/2` in no manuscript; the
     paper itself states `1/2 ≤ α ≤ 2/3`.
   - Same gate results on a GitHub-hosted x86_64 runner, run [46257533198](https://github.com/Beltran12138/oai-math-recheck/actions/runs/46257533198) (28m59s build).
+- [**382-epi**](families/382-epi/README.md): e and π are algebraically independent
+  over ℚ. December 12 release, upstream `0a7d702`.
+  - The import closure has 805 modules and 224k lines, and is Mathlib-only.
+  - Gates A, B, C and E pass on a GitHub-hosted x86_64 runner, run
+    [49528937426](https://github.com/Beltran12138/oai-math-recheck/actions/runs/49528937426),
+    with a 16m5s build.
+  - Gate F's hits were reviewed by hand:
+    - 19 elaborator `respectTransparency` options;
+    - 5 `maxSynthPendingDepth` limits;
+    - 1 mention in prose;
+    - 6 tactic definitions.
+
+    None bypasses the kernel.
+  - Covers 1 of the family's 24 comparator links. The full complex Schanuel
+    conjecture ([`families/382`](families/382/family.conf)) is **not yet checked**:
+    its closure is 5,985 modules, and the hosted runner died after 2 h.
 - [**384**](families/384/README.md), the Riemann hypothesis (Mathlib's own
   `RiemannHypothesis`), GRH for primitive Dirichlet characters, and ERH for every
   number field. December 12 release, checked at upstream `0a7d702`.
