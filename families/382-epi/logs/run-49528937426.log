@@ -1,0 +1,344 @@
+recheck (382-epi)	UNKNOWN STEP	﻿2026-12-15T11:24:53.4276513Z Current runner version: '2.338.2'
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4295235Z ##[group]Runner Image Provisioner
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4295989Z Hosted Compute Agent
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4296522Z Version: 20261111.635
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4297343Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4297973Z Build Date: 2026-11-11T01:49:01Z
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4298529Z Worker ID: {0faa1da7-e0ab-46b2-b31a-c86158d21024}
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4299110Z Region: centralus
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4299846Z Cloud: Azure
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4300295Z ##[endgroup]
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4301511Z ##[group]Operating System
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4302053Z Ubuntu
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4302504Z 26.04.1
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4302935Z LTS
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4303351Z ##[endgroup]
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4303796Z ##[group]Runner Image
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4304304Z Image: ubuntu-26.04
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4304749Z Version: 20261129.15.1
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4305766Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4307175Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4307977Z ##[endgroup]
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4308913Z ##[group]GITHUB_TOKEN Permissions
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4311099Z Contents: read
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4311591Z Metadata: read
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4312052Z Packages: read
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4312506Z ##[endgroup]
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4314133Z Secret source: Actions
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4314883Z Cache mode: write
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4315422Z Prepare workflow directory
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4609921Z Prepare all required actions
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.4676356Z Getting action download info
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.7983734Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:53.8883243Z Download action repository 'actions/upload-artifact@v7' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.0339782Z Complete job name: recheck (382-epi)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.1005938Z ##[group]Run actions/checkout@v7
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.1006866Z with:
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.1007331Z   repository: Beltran12138/oai-math-recheck
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.1010757Z   token: ***
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.1011229Z   ssh-strict: true
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.1011672Z   ssh-user: git
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.1012091Z   persist-credentials: true
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.1012537Z   clean: true
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.1012995Z   sparse-checkout-cone-mode: true
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.1013502Z   fetch-depth: 1
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.1013913Z   fetch-tags: false
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.1014355Z   show-progress: true
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.1014782Z   lfs: false
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.1015196Z   submodules: false
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.1015674Z   set-safe-directory: true
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.1016148Z   allow-unsafe-pr-checkout: false
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.1016944Z ##[endgroup]
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3136057Z Syncing repository: Beltran12138/oai-math-recheck
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3139121Z ##[group]Getting Git version info
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3140466Z Working directory is '/home/runner/work/oai-math-recheck/oai-math-recheck'
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3141708Z [command]/usr/bin/git version
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3142631Z git version 2.56.1
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3155344Z ##[endgroup]
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3162369Z Temporarily overriding HOME='/home/runner/work/_temp/a556c0b7-8345-45bc-b129-16cb9840ec63' before making global git config changes
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3164325Z Adding repository directory to the temporary git global config as a safe directory
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3168097Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/oai-math-recheck/oai-math-recheck
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3224290Z Deleting the contents of '/home/runner/work/oai-math-recheck/oai-math-recheck'
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3226783Z ##[group]Determining repository object format
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3231124Z ##[endgroup]
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3232848Z ##[group]Initializing the repository
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3234391Z [command]/usr/bin/git init /home/runner/work/oai-math-recheck/oai-math-recheck
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3304272Z hint: Using 'master' as the name for the initial branch. This default branch name
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3305832Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3307444Z hint: to use in all of your new repositories, which will suppress this warning,
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3308668Z hint: call:
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3309357Z hint:
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3310291Z hint: 	git config --global init.defaultBranch <name>
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3311256Z hint:
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3312210Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3313664Z hint: 'development'. The just-created branch can be renamed via this command:
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3314817Z hint:
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3315571Z hint: 	git branch -m <name>
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3316358Z hint:
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3317541Z hint: Disable this message with "git config set advice.defaultBranchName false"
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3319407Z Initialized empty Git repository in /home/runner/work/oai-math-recheck/oai-math-recheck/.git/
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3322245Z [command]/usr/bin/git remote add origin https://github.com/Beltran12138/oai-math-recheck
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3368865Z ##[endgroup]
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3370459Z ##[group]Disabling automatic garbage collection
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3371891Z [command]/usr/bin/git config --local gc.auto 0
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3395166Z ##[endgroup]
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3396159Z ##[group]Setting up auth
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3399300Z Removing SSH command configuration
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3404730Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3430011Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3830033Z Removing HTTP extra header
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3832001Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.3855269Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.4069862Z Removing includeIf entries pointing to credentials config files
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.4074135Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.4096946Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.4283483Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-851a0b8b-6637-4a9b-8e0e-85a78582f92a.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.4311103Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/oai-math-recheck/oai-math-recheck/.git.path /home/runner/work/_temp/git-credentials-851a0b8b-6637-4a9b-8e0e-85a78582f92a.config
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.4334177Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/oai-math-recheck/oai-math-recheck/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-851a0b8b-6637-4a9b-8e0e-85a78582f92a.config
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.4361194Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-851a0b8b-6637-4a9b-8e0e-85a78582f92a.config
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.4385460Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-851a0b8b-6637-4a9b-8e0e-85a78582f92a.config
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.4407939Z ##[endgroup]
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.4409335Z ##[group]Fetching the repository
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.4414221Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +62c77dd3aa767cbd7410c621b4b233d2a3872219:refs/remotes/origin/ci-382
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.9107871Z From https://github.com/Beltran12138/oai-math-recheck
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.9109596Z  * [new ref]         62c77dd3aa767cbd7410c621b4b233d2a3872219 -> origin/ci-382
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.9116410Z [command]/usr/bin/git branch --list --remote origin/ci-382
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.9134617Z   origin/ci-382
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.9141335Z [command]/usr/bin/git rev-parse refs/remotes/origin/ci-382
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.9158365Z 62c77dd3aa767cbd7410c621b4b233d2a3872219
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.9162078Z ##[endgroup]
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.9163582Z ##[group]Determining the checkout info
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.9165151Z ##[endgroup]
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.9166409Z [command]/usr/bin/git sparse-checkout disable
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.9210902Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.9234726Z ##[group]Checking out the ref
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.9237313Z [command]/usr/bin/git checkout --progress --force -B ci-382 refs/remotes/origin/ci-382
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.9373523Z Switched to a new branch 'ci-382'
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.9379124Z branch 'ci-382' set up to track 'origin/ci-382'.
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.9382448Z ##[endgroup]
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.9417035Z [command]/usr/bin/git log -1 --format=%H
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.9435038Z 62c77dd3aa767cbd7410c621b4b233d2a3872219
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.9641330Z ##[group]Run curl -sSfL https://github.com/leanprover/elan/releases/download/v4.1.2/elan-x86_64-unknown-linux-gnu.tar.gz \
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.9644155Z ^[[36;1mcurl -sSfL https://github.com/leanprover/elan/releases/download/v4.1.2/elan-x86_64-unknown-linux-gnu.tar.gz \^[[0m
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.9645991Z ^[[36;1m  | tar xz^[[0m
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.9647037Z ^[[36;1m./elan-init -y --default-toolchain none^[[0m
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.9648061Z ^[[36;1mecho "$HOME/.elan/bin" >> "$GITHUB_PATH"^[[0m
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.9670855Z shell: /usr/bin/bash -e {0}
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:24:54.9671676Z ##[endgroup]
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:03.3723486Z ##[group]Run df -h / | tail -1
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:03.3723957Z ^[[36;1mdf -h / | tail -1^[[0m
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:03.3724299Z ^[[36;1mfree -g | head -2^[[0m
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:03.3749220Z shell: /usr/bin/bash -e {0}
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:03.3749674Z ##[endgroup]
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:03.4534066Z /dev/root       145G   58G   87G  40% /
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:03.4558004Z                total        used        free      shared  buff/cache   available
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:03.4558869Z Mem:              15           0          14           0           0          14
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:03.5125087Z ##[group]Run if [ -n "$UPSTREAM_SHA_IN" ]; then export UPSTREAM_SHA="$UPSTREAM_SHA_IN"; fi
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:03.5125710Z ^[[36;1mif [ -n "$UPSTREAM_SHA_IN" ]; then export UPSTREAM_SHA="$UPSTREAM_SHA_IN"; fi^[[0m
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:03.5126320Z ^[[36;1m# No chmod here on purpose: the scripts must be executable straight^[[0m
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:03.5127135Z ^[[36;1m# from a clone, exactly as the README tells readers to run them.^[[0m
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:03.5127594Z ^[[36;1m./recheck.sh "$FAMILY"^[[0m
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:03.5144658Z shell: /usr/bin/bash -e {0}
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:03.5145114Z env:
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:03.5145458Z   FAMILY: 382-epi
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:03.5145839Z   UPSTREAM_SHA_IN: 
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:03.5146154Z ##[endgroup]
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:03.5956149Z 
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:03.5957100Z ==> fetching OAI/NumberTheory/Transcendence from openai/math @ 0a7d702ba75d
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:07.5363305Z     11724 files, 2418679 lines
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:07.5363860Z 
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:07.5365262Z ==> import closure of: OAI.NumberTheory.Transcendence.Exponential.EulerPi ComparatorChallenges.AlgebraicIndependenceEPi
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:07.7686046Z     closure modules: 805
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:07.7687014Z           1  ComparatorChallenges/AlgebraicIndependenceEPi
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:07.7687638Z         804  OAI/NumberTheory/Transcendence
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:07.7688264Z     external import roots: Lean Mathlib
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:07.7688841Z     missing (imported but no file): none
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:07.7689630Z     closure size: 8868272 bytes, 224397 lines
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:07.7690364Z 
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:07.7690718Z ==> checking the family imports nothing beyond Mathlib
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:07.7912477Z     ok: Mathlib only
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:07.7913050Z 
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:07.7913785Z ==> assembling a minimal Lake project
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:12.9279589Z     copied 804 closure modules (not whole directories)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:12.9511917Z     mathlib -> d13f23b723b8  (read from upstream manifest)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:12.9533056Z     no audit files for this family -- build-only re-check
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:12.9533801Z 
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:25:12.9534005Z ==> lake exe cache get
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:27:03.4345482Z 
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:27:03.4346501Z ==> lake build OAI   (this is OpenAI's proof; none of our code is in it)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:08.8300006Z     exit=0  wall=16m05s
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:08.8300490Z 
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:08.8300809Z ==> handing off to audit.sh
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:08.8371120Z 
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:08.8371847Z --- gate A: OpenAI's proof compiles
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:08.8606081Z     PASS  804/804 modules compiled (804 built this run), exit 0, wall 16m5s
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:08.8607148Z 
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:08.8607493Z --- gate B: the headline theorems rest on no axiom beyond the standard three
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:15.1837251Z       'OAI.NumberTheory.Transcendence.Exponential.algebraicIndependent_e_pi' depends on axioms: [propext,
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:15.1840514Z        Classical.choice,
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:15.1841313Z        Quot.sound]
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:15.1976214Z     PASS  1/1 theorems: [propext, Classical.choice, Quot.sound], no sorry
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:15.1977454Z 
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:15.1978572Z --- gate C: what is proved is the statement in the comparator challenge
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:31.9149511Z     PASS  1 constants identical after elaboration (types, universe params, definition bodies)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:31.9150139Z 
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:31.9150578Z --- gate D: definitions compared against the challenge are verbatim the challenge's
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:31.9151869Z     SKIP  family.conf does not declare COPIED_DEFS / COPIED_INTO / CHALLENGE
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:31.9152391Z 
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:31.9152592Z --- gate E: negative control: a wrong constant must be rejected
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:43.2480550Z     PASS  rejected: differs in OAI.NumberTheory.Transcendence.Exponential.algebraicIndependent_e_pi 
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:43.2495819Z 
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:43.2496735Z --- gate F: no kernel bypass, no custom axioms, dependencies untouched
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:43.3100920Z       set_option, benign     53  (resource limits / autoImplicit / linter / quotPrecheck; not failed)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:43.3226060Z       set_option, other      26
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:43.3378921Z       ^axiom                 0
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:43.3491997Z       native_decide          0
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:43.3629386Z       \bunsafe\b             0
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:43.3728682Z       implemented_by         0
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:43.3847996Z       @\[extern              0
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:43.3942589Z       Lean\.ofReduceBool     0
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:43.4078583Z       #exit                  0
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.6106206Z       macro/elab/syntax      6
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.6128558Z       code: OAI/NumberTheory/Transcendence/Tensor/Diagonal/Bound.lean:394: syntax (name := diagBound) "diag_bound " term:max (" [" term
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.6129414Z       code: OAI/NumberTheory/Transcendence/Tensor/Diagonal/Bound.lean:396: elab_rules : tactic
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.6130395Z       code: OAI/NumberTheory/Transcendence/Arith/Scl.lean:975: syntax (name := tacticScl)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.6131551Z       code: OAI/NumberTheory/Transcendence/Shared/GenericPoint.lean:301: syntax (name := genericPoint) "generic_point " (num ppSpace)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.6132800Z       code: OAI/NumberTheory/Transcendence/Shared/GenericPoint.lean:318: elab:max "event_here " id:ident ppSpace h:term:max : term =>
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.6134238Z       code: OAI/NumberTheory/Transcendence/Shared/GenericPoint.lean:328: elab "it_suffices_eventually " id:ident : tactic => withMain
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.6135098Z       in a comment or string, not counted: OAI/NumberTheory/Transcendence/Arith/Scl.lean:199
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.6135603Z     FAIL  present, needs a human look: set_option(26) macro/elab/syntax(6)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7334214Z     PASS  all Lake packages match their pinned revisions
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7355340Z       toolchain: leanprover/lean4:v4.34.1
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7355671Z 
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7356157Z --- gate G: log lines the write-up quotes are really in the archived logs
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7358020Z     SKIP  no family README or no archived logs
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7358329Z 
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7358509Z ===> family 382-epi: SOME GATES FAILED
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7358993Z      logs: /home/runner/work/oai-math-recheck/oai-math-recheck/.work/382-epi/proj/{build,axioms,verify}.log
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7415067Z ##[error]Process completed with exit code 1.
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7497806Z ##[group]Run tail -60 .work/*/proj/build.log || true
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7498186Z ^[[36;1mtail -60 .work/*/proj/build.log || true^[[0m
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7538205Z shell: /usr/bin/bash -e {0}
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7538503Z ##[endgroup]
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7589998Z ✔ [5477/5511] Built OAI.NumberTheory.Transcendence.Drive.Algebra (6.0s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7590912Z ✔ [5478/5511] Built OAI.NumberTheory.Transcendence.Shared.ProdRightComm (777ms)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7591800Z ✔ [5479/5511] Built OAI.NumberTheory.Transcendence.Drive.Spectator (2.5s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7592693Z ✔ [5480/5511] Built OAI.NumberTheory.Transcendence.Drive.Engine (8.1s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7593574Z ✔ [5482/5511] Built OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Crossing (13s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7594492Z ✔ [5483/5511] Built OAI.NumberTheory.Transcendence.Curves.Integrals.FormalHol (2.3s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7595368Z ✔ [5484/5511] Built OAI.NumberTheory.Transcendence.Shared.AnalyticMatrix (2.1s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7596256Z ✔ [5485/5511] Built OAI.NumberTheory.Transcendence.Arc.Defs (4.3s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7597292Z ✔ [5487/5511] Built OAI.NumberTheory.Transcendence.Shared.JetMatHeight (2.1s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7597859Z ✔ [5488/5511] Built OAI.NumberTheory.Transcendence.Curves.Continuation.Tracing (3.2s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7598471Z ✔ [5489/5538] Built OAI.NumberTheory.Transcendence.Curves.Continuation.Cut (2.6s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7599023Z ✔ [5490/5538] Built OAI.NumberTheory.Transcendence.Curves.Taylor.TransferChart (3.0s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7599566Z ✔ [5491/5538] Built OAI.NumberTheory.Transcendence.MixedTate.LoopD.Drive (2.0s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7600116Z ✔ [5492/5538] Built OAI.NumberTheory.Transcendence.Drive.Scale (3.4s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7600645Z ✔ [5493/5538] Built OAI.NumberTheory.Transcendence.Arith.AlgHeight.PowerSeries (3.7s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7601156Z ✔ [5495/5538] Built OAI.NumberTheory.Transcendence.Arc.Route (3.7s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7601684Z ✔ [5496/5538] Built OAI.NumberTheory.Transcendence.Curves.Continuation.Display (4.3s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7602230Z ✔ [5497/5538] Built OAI.NumberTheory.Transcendence.Shared.PowBound (1.6s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7602849Z ✔ [5498/5538] Built OAI.NumberTheory.Transcendence.Shared.Matrix.UnitriangularGrowth (2.8s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7603412Z ✔ [5499/5538] Built OAI.NumberTheory.Transcendence.Arc.Card (2.7s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7603918Z ✔ [5500/5538] Built OAI.NumberTheory.Transcendence.Tensor.Dual.Transfer (6.1s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7604435Z ✔ [5501/5538] Built OAI.NumberTheory.Transcendence.Shared.AGL.Tile (6.6s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7604974Z ✔ [5502/5538] Built OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Rigidity (9.0s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7605921Z ✔ [5503/5539] Built OAI.NumberTheory.Transcendence.MixedTate.LoopD.Engine (9.3s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7606513Z ✔ [5504/5539] Built OAI.NumberTheory.Transcendence.Curves.Integrals.FormalHeight (3.8s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7607212Z ✔ [5506/5539] Built OAI.NumberTheory.Transcendence.Arc.Arithmetic (4.6s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7607711Z ✔ [5507/5539] Built OAI.NumberTheory.Transcendence.Arc.Cyclic (2.4s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7608205Z ✔ [5508/5539] Built OAI.NumberTheory.Transcendence.Drive.Closure (6.6s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7608701Z ✔ [5509/5540] Built OAI.NumberTheory.Transcendence.Arc.Preparation (3.9s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7609322Z ✔ [5512/5542] Built OAI.NumberTheory.Transcendence.Drive.Deploy (4.3s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7609851Z ✔ [5513/5542] Built OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Comparison (4.3s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7610470Z ✔ [5515/5543] Built OAI.NumberTheory.Transcendence.Curves.Taylor.JetHeight (5.2s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7611002Z ✔ [5516/5543] Built OAI.NumberTheory.Transcendence.Drive.Erase (3.3s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7611521Z ✔ [5518/5543] Built OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Kirsz (3.1s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7612066Z ✔ [5520/5545] Built OAI.NumberTheory.Transcendence.MixedTate.LoopD.Scales (11s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7612685Z ✔ [5521/5546] Built OAI.NumberTheory.Transcendence.Curves.Integrals.HolMat (6.2s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7613216Z ✔ [5524/5546] Built OAI.NumberTheory.Transcendence.Drive.Fixed (4.2s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7613755Z ✔ [5526/5549] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Theorems (2.5s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7614302Z ✔ [5528/5549] Built OAI.NumberTheory.Transcendence.Drive.Step (4.7s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7614769Z ✔ [5531/5552] Built OAI.NumberTheory.Transcendence.Arc.RouteHol (4.5s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7615279Z ✔ [5533/5695] Built OAI.NumberTheory.Transcendence.Proofs.LogarithmIndependence (2.2s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7615830Z ✔ [9012/9037] Built OAI.NumberTheory.Transcendence.Drive.Primitive (5.2s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7616481Z ✔ [9637/9728] Built OAI.NumberTheory.Transcendence.Arc.RouteLabels (4.0s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7617212Z ✔ [9714/9728] Built OAI.NumberTheory.Transcendence.Arc.RouteScene (5.2s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7617711Z ✔ [9715/9728] Built OAI.NumberTheory.Transcendence.Shared.TateAlgebra (61s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7618251Z ✔ [9716/9728] Built OAI.NumberTheory.Transcendence.Shared.TateJet (1.7s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7618907Z ✔ [9717/9728] Built OAI.NumberTheory.Transcendence.Exponential.Transport.LoopDress (3.1s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7619438Z ✔ [9718/9728] Built OAI.NumberTheory.Transcendence.Arc.SlotGate (2.0s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7619913Z ✔ [9719/9728] Built OAI.NumberTheory.Transcendence.Arc.Scene (2.4s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7620366Z ✔ [9720/9728] Built OAI.NumberTheory.Transcendence.Arc.Short (1.5s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7620824Z ✔ [9721/9728] Built OAI.NumberTheory.Transcendence.Arc.Available (2.3s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7621371Z ✔ [9722/9728] Built OAI.NumberTheory.Transcendence.Arc.RouteAvailable (1.4s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7621853Z ✔ [9723/9728] Built OAI.NumberTheory.Transcendence.Drive.Path (3.1s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7622370Z ✔ [9724/9728] Built OAI.NumberTheory.Transcendence.Proofs.ZetaAndExponentials (1.2s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7623017Z ✔ [9725/9728] Built OAI.NumberTheory.Transcendence.Proofs.ExponentialAndLogarithmIndependence (1.3s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7623620Z ✔ [9726/9728] Built OAI.NumberTheory.Transcendence.Proofs.EulerPi (1.2s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7624161Z ✔ [9727/9728] Built OAI.NumberTheory.Transcendence.Exponential.EulerPi (3.2s)
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7624562Z Build completed successfully (9728 jobs).
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7624843Z BUILD_EXIT=0
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7625123Z ELAPSED_SECONDS=965
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7697001Z ##[group]Run actions/upload-artifact@v7
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7697346Z with:
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7697627Z   name: logs-family-382-epi
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7697920Z   include-hidden-files: true
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7698556Z   path: .work/*/proj/build.log
+recheck (382-epi)	UNKNOWN STEP	.work/*/proj/cache.log
+recheck (382-epi)	UNKNOWN STEP	.work/*/proj/axioms.log
+recheck (382-epi)	UNKNOWN STEP	.work/*/proj/verify.log
+recheck (382-epi)	UNKNOWN STEP	.work/*/proj/dump-*.txt
+recheck (382-epi)	UNKNOWN STEP	.work/*/proj/dump-*.txt.err
+recheck (382-epi)	UNKNOWN STEP	.work/*/proj/*-build.log
+recheck (382-epi)	UNKNOWN STEP	
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7699162Z   if-no-files-found: warn
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7699479Z   compression-level: 6
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7699757Z   overwrite: false
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7700010Z   archive: true
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.7700294Z ##[endgroup]
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.9838294Z With the provided path, there will be 11 files uploaded
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.9843729Z Artifact name is valid!
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:44.9844520Z Root directory input is valid!
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:45.2600923Z Uploading artifact: logs-family-382-epi.zip
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:45.2628515Z Beginning upload of artifact content to blob storage
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:45.4871568Z Uploaded bytes 16174
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:45.5286202Z Finished uploading artifact content to blob storage!
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:45.5287557Z SHA256 digest of uploaded artifact is 1df76e9b30f36527a3f1655851e9d053bdeb6ff5c69b8757048892e55452e637
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:45.5288326Z Finalizing artifact upload
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:45.9844525Z Artifact logs-family-382-epi successfully finalized. Artifact ID 16872609689
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:45.9845548Z Artifact logs-family-382-epi has been successfully uploaded! Final size is 16174 bytes. Artifact ID is 16872609689
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:45.9847943Z Artifact download URL: https://github.com/Beltran12138/oai-math-recheck/actions/runs/49528937426/artifacts/16872609689
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.0035833Z Post job cleanup.
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.0810111Z [command]/usr/bin/git version
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.0852845Z git version 2.56.1
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.0882689Z Temporarily overriding HOME='/home/runner/work/_temp/9013c452-6830-4601-9708-77bb4b75904e' before making global git config changes
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.0884222Z Adding repository directory to the temporary git global config as a safe directory
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.0885492Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/oai-math-recheck/oai-math-recheck
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.0913999Z Removing SSH command configuration
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.0919788Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.0947609Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.1191164Z Removing HTTP extra header
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.1195105Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.1220356Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.1469830Z Removing includeIf entries pointing to credentials config files
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.1470601Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.1485376Z includeif.gitdir:/home/runner/work/oai-math-recheck/oai-math-recheck/.git.path
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.1486177Z includeif.gitdir:/home/runner/work/oai-math-recheck/oai-math-recheck/.git/worktrees/*.path
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.1487178Z includeif.gitdir:/github/workspace/.git.path
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.1487903Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.1493318Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/oai-math-recheck/oai-math-recheck/.git.path
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.1522236Z /home/runner/work/_temp/git-credentials-851a0b8b-6637-4a9b-8e0e-85a78582f92a.config
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.1525690Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/oai-math-recheck/oai-math-recheck/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-851a0b8b\-6637\-4a9b\-8e0e\-85a78582f92a\.config
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.1557598Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/oai-math-recheck/oai-math-recheck/.git/worktrees/*.path
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.1576315Z /home/runner/work/_temp/git-credentials-851a0b8b-6637-4a9b-8e0e-85a78582f92a.config
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.1594786Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/oai-math-recheck/oai-math-recheck/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-851a0b8b\-6637\-4a9b\-8e0e\-85a78582f92a\.config
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.1621932Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.1638653Z /github/runner_temp/git-credentials-851a0b8b-6637-4a9b-8e0e-85a78582f92a.config
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.1645005Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-851a0b8b\-6637\-4a9b\-8e0e\-85a78582f92a\.config
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.1669989Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.1686365Z /github/runner_temp/git-credentials-851a0b8b-6637-4a9b-8e0e-85a78582f92a.config
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.1692158Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-851a0b8b\-6637\-4a9b\-8e0e\-85a78582f92a\.config
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.1717204Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.1899671Z Removing credentials config '/home/runner/work/_temp/git-credentials-851a0b8b-6637-4a9b-8e0e-85a78582f92a.config'
+recheck (382-epi)	UNKNOWN STEP	2026-12-15T11:43:46.2016786Z Cleaning up orphan processes
