@@ -1,0 +1,1 @@
+OAI.NumberTheory.Beal.fermatLastTheorem	theorem	[]	type=FermatLastTheorem

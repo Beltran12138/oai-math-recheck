@@ -143,6 +143,30 @@ what a pass does not show.
   - We found the exact rectangular formula and `α = 1/2` in no manuscript; the
     paper itself states `1/2 ≤ α ≤ 2/3`.
   - Same gate results on a GitHub-hosted x86_64 runner, run [46257533198](https://github.com/Beltran12138/oai-math-recheck/actions/runs/46257533198) (28m59s build).
+- [**385**](families/385/README.md): Beal's conjecture, and
+  [**385-flt**](families/385-flt/README.md): Fermat's Last Theorem (Mathlib's
+  own `FermatLastTheorem`), derived from Beal. December 14 release, upstream `d8a83e9`.
+  - The import closures have 925 and 926 modules, about 176k lines, and are
+    Mathlib-only.
+  - Gates A, B, C and E pass on GitHub-hosted x86_64 runners, runs
+    [49603928850](https://github.com/Beltran12138/oai-math-recheck/actions/runs/49603928850)
+    and [49603945533](https://github.com/Beltran12138/oai-math-recheck/actions/runs/49603945533).
+    A local WSL x86_64 run gives the same results.
+  - **Gate E found a hole in our own gate C.**
+    - Beal's statement is a definition outside `OAI`, which the solution re-declares.
+    - Our dump tool only followed `OAI.*` constants, so the definition's body was
+      never compared.
+    - Fixed in `3084929`.
+    - The archived dumps of families 102–384 reference no such constant, so their
+      results stand.
+  - Gate F's hits were reviewed by hand:
+    - 5 `Elab.async false`;
+    - 16 tactic and term elaborators, several of which hand large computations
+      to the kernel.
+
+    None bypasses the kernel.
+  - Upstream says the Lean proof differs from the paper's. The family's other
+    results (Erdős–Mollin–Walsh and others) are not formalized.
 - [**382-epi**](families/382-epi/README.md): e and π are algebraically independent
   over ℚ. December 12 release, upstream `0a7d702`.
   - The import closure has 805 modules and 224k lines, and is Mathlib-only.
