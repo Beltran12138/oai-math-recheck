@@ -12,8 +12,13 @@ makes a new type, so the copy-and-defeq check used for family 325 cannot work.
 What is compared, per constant: kind, universe parameters, type, and for
 definitions the body.  Theorem bodies are never followed -- the challenge's is
 `sorry` and the solution's is the proof, and neither is the statement.
-Constants outside `OAI` (Mathlib, core) are not dumped: both modules are built
-against the same pinned Mathlib, so those are the same by construction.
+Constants defined in a pinned dependency (Lean core, Mathlib and its packages)
+are not dumped: both modules are built against the same pinned Mathlib, so
+those are the same by construction.  Every other constant is followed.  Until
+2026-12-15 the rule was "follow only names under `OAI`"; family 385 broke it,
+because its statement lives in `BealConjecture.bealConjecture`, which the
+solution re-declares outside `OAI`, so its body was never compared (gate E
+caught this: a perturbed statement dumped identically).
 -/
 import Lean
 open Lean
@@ -63,6 +68,17 @@ def line (ci : ConstantInfo) : String :=
     base ++ s!"\tparams={d.numParams}\tindices={d.numIndices}\tctors={d.ctors}\trec={d.isRec}"
   | _ => base
 
+/-- Roots of the modules of pinned dependencies.  A constant whose defining
+module starts with one of these is shared by construction and not followed. -/
+def depRoots : List Name :=
+  [`Init, `Std, `Lean, `Lake, `Mathlib, `Batteries, `Aesop, `Qq, `ProofWidgets,
+   `Plausible, `ImportGraph, `LeanSearchClient]
+
+def isDep (env : Environment) (n : Name) : Bool :=
+  match env.getModuleIdxFor? n with
+  | some i => depRoots.contains (env.header.moduleNames[i]!).getRoot
+  | none => false
+
 unsafe def main (args : List String) : IO UInt32 := do
   let some modStr := args.head?
     | IO.eprintln "usage: StatementDump <module> <theorem>..."; return 64
@@ -88,7 +104,7 @@ unsafe def main (args : List String) : IO UInt32 := do
     | some ci =>
       out := out.push (line ci)
       for r in refsOf ci do
-        if r.getRoot == `OAI && !seen.contains r then
+        if !isDep env r && !seen.contains r then
           todo := todo.push r
   for l in out.qsort (· < ·) do
     IO.println l
