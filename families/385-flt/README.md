@@ -37,8 +37,19 @@ the root-level `FermatLastTheorem` and not a shadow inside `OAI.NumberTheory.Bea
    gives gcd > 1. That contradicts gcd = 1.
 
 So everything rests on the Beal proof checked in [`../385`](../385/). This is
-not a formalization of Wiles's proof: FLT is derived from the Beal proof. I
-have not checked whether that proof uses any of the same ideas.
+not a formalization of Wiles's proof: FLT is derived from the Beal proof,
+and the closure contains no Frey curve or modularity argument.
+
+**FLT is not derived from scratch, though.** The Beal proof splits by
+exponent signature (`Beal/Signatures.lean:56-81`). Two signatures are
+discharged by Mathlib's existing proofs:
+- (3,3,3) by `fermatLastTheoremThree` (`Beal/SmallSignatures.lean:24-26`;
+  Mathlib `NumberTheory/FLT/Three.lean:751`);
+- (4,4,4) by `fermatLastTheoremFour` (`Beal/Pair.lean:94-103`;
+  Mathlib `NumberTheory/FLT/Four.lean:267`).
+
+So those two cases of this FLT proof are Mathlib's classical proofs. The
+other signatures use the new argument.
 
 ## Gates
 
