@@ -1,0 +1,38 @@
+# `aws ec2 get-console-output --instance-id i-017157482f337a70a --latest`, lines tagged R382,
+# copied from the CloudShell terminal on 2026-12-17 after termination.  Instance: r7i.4xlarge
+# (16 vCPU, 128 GiB) + 16 GiB swap file, ap-southeast-2, Ubuntu 24.04 (ami-086edc449e231b99d).
+# Lines from a progress loop every 5 min: memory in MiB, number of running lean processes,
+# number of compiled OAI .olean files.  The two P*_EXIT=127 lines at 04:14 are a bug in our
+# boot script (git clone ran in /); the build was restarted by hand at 04:18.
+R382 2026-12-17T04:14:35Z phase1 P1_EXIT=127
+R382 2026-12-17T04:14:35Z phase2 P2_EXIT=127
+R382 2026-12-17T04:18:38Z harness 3b069d4 385-flt README: FLT(3) and FLT(4) come from Mathlib
+R382 2026-12-17T04:19:35Z mem used 1659 avail 125097 swap 0 lean=0 oleans=0
+R382 2026-12-17T04:24:35Z mem used 4202 avail 122554 swap 0 lean=8 oleans=498
+R382 2026-12-17T04:29:35Z mem used 4402 avail 122354 swap 0 lean=7 oleans=1209
+R382 2026-12-17T04:34:35Z mem used 9662 avail 117095 swap 0 lean=8 oleans=1887
+R382 2026-12-17T04:39:36Z mem used 18355 avail 108401 swap 0 lean=8 oleans=2514
+R382 2026-12-17T04:44:36Z mem used 18628 avail 108128 swap 0 lean=8 oleans=3127
+R382 2026-12-17T04:49:36Z mem used 51212 avail 75544 swap 0 lean=8 oleans=3601
+R382 2026-12-17T04:54:36Z mem used 114164 avail 12593 swap 0 lean=8 oleans=4009
+R382 2026-12-17T04:59:38Z mem used 122945 avail 3812 swap 12647 lean=8 oleans=4132
+R382 2026-12-17T05:04:39Z mem used 73994 avail 52762 swap 14095 lean=8 oleans=4185
+R382 2026-12-17T05:09:39Z mem used 60872 avail 65884 swap 10429 lean=7 oleans=4534
+R382 2026-12-17T05:14:39Z mem used 100906 avail 25850 swap 8496 lean=8 oleans=4883
+R382 2026-12-17T05:19:39Z mem used 32441 avail 94316 swap 7579 lean=8 oleans=5494
+R382 2026-12-17T05:24:39Z mem used 32682 avail 94074 swap 7576 lean=1 oleans=5959
+R382 2026-12-17T05:29:39Z mem used 38441 avail 88315 swap 7576 lean=1 oleans=5959
+R382 2026-12-17T05:34:40Z mem used 63804 avail 62953 swap 7576 lean=1 oleans=5959
+R382 2026-12-17T05:39:40Z mem used 96403 avail 30354 swap 7576 lean=1 oleans=5959
+R382 2026-12-17T05:44:40Z mem used 117593 avail 9163 swap 7576 lean=1 oleans=5959
+R382 2026-12-17T05:49:40Z mem used 23511 avail 103245 swap 82 lean=2 oleans=5960
+R382 2026-12-17T05:54:40Z mem used 23055 avail 103701 swap 82 lean=2 oleans=5960
+R382 2026-12-17T05:59:40Z mem used 25733 avail 101024 swap 82 lean=1 oleans=5962
+R382 2026-12-17T06:00:55Z phase1 P1_EXIT=1
+R382 2026-12-17T06:04:40Z mem used 15155 avail 111601 swap 18 lean=1 oleans=5964
+R382 2026-12-17T06:09:40Z mem used 57644 avail 69112 swap 18 lean=1 oleans=5964
+R382 2026-12-17T06:14:40Z mem used 100805 avail 25951 swap 18 lean=1 oleans=5964
+R382 2026-12-17T06:19:41Z mem used 126169 avail 588 swap 3114 lean=1 oleans=5964
+R382 2026-12-17T06:24:41Z mem used 126091 avail 665 swap 7034 lean=1 oleans=5964
+R382 2026-12-17T06:29:41Z mem used 126347 avail 410 swap 8191 lean=1 oleans=5964
+R382 2026-12-17T06:34:41Z mem used 126047 avail 709 swap 8627 lean=1 oleans=5964

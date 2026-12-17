@@ -103,4 +103,5 @@ They only produce terms, and the kernel checks those terms.
 - **Schanuel (`../382`), run 49462812086.** That run is not this check. Its
   closure is 5,985 modules and 1,409,441 lines. After 2 h the hosted runner
   "lost communication with the server", with no build log. We believe it ran
-  out of memory, but we cannot show that. A local build is in progress.
+  out of memory, but we cannot show that. Later local and AWS builds show one
+  module needing more than about 135 GB; see [`../382`](../382/).

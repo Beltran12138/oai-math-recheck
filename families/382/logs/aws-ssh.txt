@@ -1,0 +1,19 @@
+# Commands run over EC2 Instance Connect from CloudShell on 2026-12-17, output copied from the terminal.
+# Phase 1 = LEAN_NUM_THREADS=8, phase 2 = LEAN_NUM_THREADS=1 (resume).
+
+## ~06:30Z  ps -eo pid,etimes,rss,args --sort=-rss | grep -m3 "[l]ean "   (rss in KiB; args truncated at 220 chars)
+174499    1795 127130484 /home/ubuntu/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/ubuntu/oai-math-recheck/.work/382/proj/OAI/NumberTheory/Transcendence/Deep/Absolute/PPOmegaAction.lean -o /home/ubuntu/oa
+
+## tail -5 ~/recheck-382-p1.log
+==> BUILD FAILED
+error: Lean exited with code 137
+error: build failed
+P1_EXIT=1
+
+## ~06:35Z  free -m | head -3 ; sudo dmesg | grep -i -m3 "killed process"
+               total        used        free      shared  buff/cache   available
+Mem:          126757      126169         971           2         692         588
+Swap:          16383        8641        7742
+[ 2946.800059] Out of memory: Killed process 91345 (lean) total-vm:95975468kB, anon-rss:72808056kB, file-rss:6108kB, shmem-rss:0kB, UID:1000 pgtables:216884kB oom_score_adj:0
+
+## 06:35:15Z  aws ec2 terminate-instances  ->  shutting-down   (later: describe-instances -> terminated; describe-volumes -> none)

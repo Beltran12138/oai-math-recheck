@@ -1,0 +1,221 @@
+
+==> fetching OAI/NumberTheory/Transcendence from openai/math @ 0a7d702ba75d
+error: RPC failed; curl 56 GnuTLS recv error (-9): Error decoding the received TLS packet.
+error: 9229 bytes of body are still expected
+fetch-pack: unexpected disconnect while reading sideband packet
+fatal: early EOF
+fatal: fetch-pack: invalid index-pack output
+fatal: could not fetch 6a074f8432d81d9ba1b67a4b58f371b79d07666e from promisor remote
+RECHECK_EXIT=128
+
+==> fetching OAI/NumberTheory/Transcendence from openai/math @ 0a7d702ba75d
+error: RPC failed; curl 56 GnuTLS recv error (-9): Error decoding the received TLS packet.
+error: 543 bytes of body are still expected
+fetch-pack: unexpected disconnect while reading sideband packet
+fatal: early EOF
+fatal: fetch-pack: invalid index-pack output
+fatal: could not fetch 6a074f8432d81d9ba1b67a4b58f371b79d07666e from promisor remote
+=== run 2026-12-15T12:07:06Z
+
+==> fetching OAI/NumberTheory/Transcendence from openai/math @ 0a7d702ba75d
+    11724 files, 2418679 lines
+
+==> import closure of: OAI.NumberTheory.Transcendence.Schanuel ComparatorChallenges.Schanuel
+    closure modules: 5985
+          1  ComparatorChallenges/Schanuel
+          1  OAI/Algebra/PowerSeries
+          1  OAI/Analysis/BlockShear
+          1  OAI/Analysis/DirectedMetric
+          1  OAI/Analysis/FiniteMean
+          7  OAI/Analysis/Harmonic
+          3  OAI/Analysis/MatrixNorm
+          1  OAI/Analysis/NegligibleDistance
+          1  OAI/Analysis/PermutationMatrix
+          1  OAI/Analysis/QuasiAdditive
+          1  OAI/Analysis/QuasiAdditivePi
+          1  OAI/Analysis/RealGerm
+          1  OAI/Analysis/TensorNorm
+          1  OAI/Analysis/UltrafilterScale
+          1  OAI/Combinatorics/DirectedWalk
+          1  OAI/NumberTheory/Approximation
+       5961  OAI/NumberTheory/Transcendence
+    external import roots: Lean Mathlib
+    missing (imported but no file): none
+    closure size: 55876761 bytes, 1409441 lines
+
+==> checking the family imports nothing beyond Mathlib
+    ok: Mathlib only
+
+==> assembling a minimal Lake project
+    copied 5984 closure modules (not whole directories)
+    mathlib -> d13f23b723b8  (read from upstream manifest)
+    no audit files for this family -- build-only re-check
+
+==> lake exe cache get
+
+==> lake build OAI   (this is OpenAI's proof; none of our code is in it)
+=== run (resume, LEAN_NUM_THREADS=7) 2026-12-15T17:57:10Z
+
+==> fetching OAI/NumberTheory/Transcendence from openai/math @ 0a7d702ba75d
+    11724 files, 2418679 lines
+
+==> import closure of: OAI.NumberTheory.Transcendence.Schanuel ComparatorChallenges.Schanuel
+    closure modules: 5985
+          1  ComparatorChallenges/Schanuel
+          1  OAI/Algebra/PowerSeries
+          1  OAI/Analysis/BlockShear
+          1  OAI/Analysis/DirectedMetric
+          1  OAI/Analysis/FiniteMean
+          7  OAI/Analysis/Harmonic
+          3  OAI/Analysis/MatrixNorm
+          1  OAI/Analysis/NegligibleDistance
+          1  OAI/Analysis/PermutationMatrix
+          1  OAI/Analysis/QuasiAdditive
+          1  OAI/Analysis/QuasiAdditivePi
+          1  OAI/Analysis/RealGerm
+          1  OAI/Analysis/TensorNorm
+          1  OAI/Analysis/UltrafilterScale
+          1  OAI/Combinatorics/DirectedWalk
+          1  OAI/NumberTheory/Approximation
+       5961  OAI/NumberTheory/Transcendence
+    external import roots: Lean Mathlib
+    missing (imported but no file): none
+    closure size: 55876761 bytes, 1409441 lines
+
+==> checking the family imports nothing beyond Mathlib
+    ok: Mathlib only
+
+==> assembling a minimal Lake project
+    copied 5984 closure modules (not whole directories)
+    mathlib -> d13f23b723b8  (read from upstream manifest)
+    no audit files for this family -- build-only re-check
+
+==> lake exe cache get
+
+==> lake build OAI   (this is OpenAI's proof; none of our code is in it)
+=== run (resume, LEAN_NUM_THREADS=4) 2026-12-15T18:06:12Z
+
+==> fetching OAI/NumberTheory/Transcendence from openai/math @ 0a7d702ba75d
+    11724 files, 2418679 lines
+
+==> import closure of: OAI.NumberTheory.Transcendence.Schanuel ComparatorChallenges.Schanuel
+    closure modules: 5985
+          1  ComparatorChallenges/Schanuel
+          1  OAI/Algebra/PowerSeries
+          1  OAI/Analysis/BlockShear
+          1  OAI/Analysis/DirectedMetric
+          1  OAI/Analysis/FiniteMean
+          7  OAI/Analysis/Harmonic
+          3  OAI/Analysis/MatrixNorm
+          1  OAI/Analysis/NegligibleDistance
+          1  OAI/Analysis/PermutationMatrix
+          1  OAI/Analysis/QuasiAdditive
+          1  OAI/Analysis/QuasiAdditivePi
+          1  OAI/Analysis/RealGerm
+          1  OAI/Analysis/TensorNorm
+          1  OAI/Analysis/UltrafilterScale
+          1  OAI/Combinatorics/DirectedWalk
+          1  OAI/NumberTheory/Approximation
+       5961  OAI/NumberTheory/Transcendence
+    external import roots: Lean Mathlib
+    missing (imported but no file): none
+    closure size: 55876761 bytes, 1409441 lines
+
+==> checking the family imports nothing beyond Mathlib
+    ok: Mathlib only
+
+==> assembling a minimal Lake project
+    copied 5984 closure modules (not whole directories)
+    mathlib -> d13f23b723b8  (read from upstream manifest)
+    no audit files for this family -- build-only re-check
+
+==> lake exe cache get
+
+==> lake build OAI   (this is OpenAI's proof; none of our code is in it)
+    exit=1  wall=606m14s
+
+==> BUILD FAILED
+error: Lean exited with code 137
+error: Lean exited with code 137
+error: Lean exited with code 137
+error: Lean exited with code 137
+error: Lean exited with code 137
+RECHECK_EXIT=1
+=== run (resume, LEAN_NUM_THREADS=1) 2026-12-16T04:19:50Z
+
+==> fetching OAI/NumberTheory/Transcendence from openai/math @ 0a7d702ba75d
+    11724 files, 2418679 lines
+
+==> import closure of: OAI.NumberTheory.Transcendence.Schanuel ComparatorChallenges.Schanuel
+    closure modules: 5985
+          1  ComparatorChallenges/Schanuel
+          1  OAI/Algebra/PowerSeries
+          1  OAI/Analysis/BlockShear
+          1  OAI/Analysis/DirectedMetric
+          1  OAI/Analysis/FiniteMean
+          7  OAI/Analysis/Harmonic
+          3  OAI/Analysis/MatrixNorm
+          1  OAI/Analysis/NegligibleDistance
+          1  OAI/Analysis/PermutationMatrix
+          1  OAI/Analysis/QuasiAdditive
+          1  OAI/Analysis/QuasiAdditivePi
+          1  OAI/Analysis/RealGerm
+          1  OAI/Analysis/TensorNorm
+          1  OAI/Analysis/UltrafilterScale
+          1  OAI/Combinatorics/DirectedWalk
+          1  OAI/NumberTheory/Approximation
+       5961  OAI/NumberTheory/Transcendence
+    external import roots: Lean Mathlib
+    missing (imported but no file): none
+    closure size: 55876761 bytes, 1409441 lines
+
+==> checking the family imports nothing beyond Mathlib
+    ok: Mathlib only
+
+==> assembling a minimal Lake project
+    copied 5984 closure modules (not whole directories)
+    mathlib -> d13f23b723b8  (read from upstream manifest)
+    no audit files for this family -- build-only re-check
+
+==> lake exe cache get
+
+==> lake build OAI   (this is OpenAI's proof; none of our code is in it)
+=== run (resume, LEAN_NUM_THREADS=1) 2026-12-16T11:39:55Z
+
+==> fetching OAI/NumberTheory/Transcendence from openai/math @ 0a7d702ba75d
+    11724 files, 2418679 lines
+
+==> import closure of: OAI.NumberTheory.Transcendence.Schanuel ComparatorChallenges.Schanuel
+    closure modules: 5985
+          1  ComparatorChallenges/Schanuel
+          1  OAI/Algebra/PowerSeries
+          1  OAI/Analysis/BlockShear
+          1  OAI/Analysis/DirectedMetric
+          1  OAI/Analysis/FiniteMean
+          7  OAI/Analysis/Harmonic
+          3  OAI/Analysis/MatrixNorm
+          1  OAI/Analysis/NegligibleDistance
+          1  OAI/Analysis/PermutationMatrix
+          1  OAI/Analysis/QuasiAdditive
+          1  OAI/Analysis/QuasiAdditivePi
+          1  OAI/Analysis/RealGerm
+          1  OAI/Analysis/TensorNorm
+          1  OAI/Analysis/UltrafilterScale
+          1  OAI/Combinatorics/DirectedWalk
+          1  OAI/NumberTheory/Approximation
+       5961  OAI/NumberTheory/Transcendence
+    external import roots: Lean Mathlib
+    missing (imported but no file): none
+    closure size: 55876761 bytes, 1409441 lines
+
+==> checking the family imports nothing beyond Mathlib
+    ok: Mathlib only
+
+==> assembling a minimal Lake project
+    copied 5984 closure modules (not whole directories)
+    mathlib -> d13f23b723b8  (read from upstream manifest)
+    no audit files for this family -- build-only re-check
+
+==> lake exe cache get
+
+==> lake build OAI   (this is OpenAI's proof; none of our code is in it)

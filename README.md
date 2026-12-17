@@ -181,8 +181,10 @@ what a pass does not show.
 
     None bypasses the kernel.
   - Covers 1 of the family's 24 comparator links. The full complex Schanuel
-    conjecture ([`families/382`](families/382/family.conf)) is **not yet checked**:
-    its closure is 5,985 modules, and the hosted runner died after 2 h.
+    conjecture ([`families/382`](families/382/README.md)) is **not checked**:
+    one 105-line module, `PPOmegaAction.lean`, needs more than about 135 GB to
+    compile. On a 128 GiB machine 5,964 of 5,984 OAI modules compiled; the 20
+    that did not include that module and the Schanuel theorem.
 - [**384**](families/384/README.md), the Riemann hypothesis (Mathlib's own
   `RiemannHypothesis`), GRH for primitive Dirichlet characters, and ERH for every
   number field. December 12 release, checked at upstream `0a7d702`.
